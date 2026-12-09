@@ -1,0 +1,107 @@
+{
+  "file": "AC_Introduction_to_Set_Theory.pdf",
+  "numPages": 25,
+  "totalChars": 5127,
+  "pages": [
+    {
+      "page": 1,
+      "text": "I NTRODUCTION TO SET THEORY\n1\nA.Charles, M Sc., PGDCA., MPhil(CS).,\nAssociate Professor in Computer Science,\nSt.Joseph’s College (Autonomous),\nTiruchirappallai-620 002."
+    },
+    {
+      "page": 2,
+      "text": "T OPICS\n Basic concepts of Set theory\n Types of Set\n Operations on Sets\n Laws of Set theory (Set\nIdentities)\n2"
+    },
+    {
+      "page": 3,
+      "text": " A collection of well defined objects is called a\nset and described with in braces({}).\n The uppercase English alphabets, with or\nwithout subscripts, are used to denote sets and\nlowercase English alphabets are used for denote\nobjects of the set.\n E.g. A set of all Alphabets A={ a, b, c,…..,z}\n Any object in the set is called element or\nmember of the set.\n If x is an element of the set A, then we can read\nas ‘”x belongs to A” or “x is in A” , and if x is\nnot an element of X, then we can read as ‘” x\ndoes not belongs to A”\n3\nBasic Definition"
+    },
+    {
+      "page": 4,
+      "text": " Typically sets are described by two methods\n Roster or list method:\n-In this method, all the elements are listed\nin braces.\nE.g. A = {2, 3, 5, 7, 11, 13 }\n Set-Builder method:\n-In this method, elements are described\nby the property they satisfy.\nE.g. A = { x : x is a prime number less\nthan 15}\n4\nCont……"
+    },
+    {
+      "page": 5,
+      "text": " The number of elements in the set A is\ncalled cardinality of the set A, denoted by\n|A| or n(A) .\n We note that in any set the elements are\ndistinct. The collection of sets is also a set.\nE.g. S = {2, {3, 5}, 7, 11, 13 }\n Here {3, 5} itself one set and it is one\nelement of S and |S|=4.\n5\nCardinality"
+    },
+    {
+      "page": 6,
+      "text": " Universal set\n A set which contains all objects under\nconsideration is called as Universal set and\nis denoted by E or U.\n E.g. For example, U = {0,1,2,3,4,5,6,7,8,9}\nmay be considered as a universal set when\nwe consider sets A = {0,1,3,5} and\nB = {1,4,7}\n6\nTypes of Set"
+    },
+    {
+      "page": 7,
+      "text": " Finite or Infinite\n A set is called finite if it contains finite\nnumber of distinct elements; otherwise,\na set is infinite.\n E.g. A={Charles, Kumar, Mohan, Ravi} is a\nfinite set\n E.g. B={1,2,3,4,5,……..} is an infinite set\n7\nCont……"
+    },
+    {
+      "page": 8,
+      "text": " Null Set\n A set contains no element is called a null\nset.\n It is also called an empty set or a void set,\nor a zero set.\n It is usually denoted by the Phi( ∅ ) or two\nempty braces({ }).\n For example, the set of prime numbers\nbetween 8 and 10 is null set.\n8\nCont……"
+    },
+    {
+      "page": 9,
+      "text": "9\nCont……"
+    },
+    {
+      "page": 10,
+      "text": " Superset\n A set A is said to be a superset of set B, if\nB is a subset of A.\n It is denoted by A ⊇ B.\n E.g. A = { 1, 2, 3, 4, 7, 8 } and B =\n{1, 2, 3, 4 } Then A ⊇ B.\n10\nCont……"
+    },
+    {
+      "page": 11,
+      "text": " Proper subset\n A set is A is said to be a proper subset of\nB, if A is a subset of B and there is at least\none element in B, which is not an element\nof A.\n E.g. A = {1, 2, 3, 4 } and B = { 1, 2, 3, 4,\n7, 8 }\n Here A is a Proper Subset of B\n11\nCont……"
+    },
+    {
+      "page": 12,
+      "text": " Singleton Set\n A set contains only one element is\ncalled a singleton set.\n For example, the set of prime numbers\nbetween 24 and 30 is a singleton set, its\nOnly element being 29.\n12\nCont……"
+    },
+    {
+      "page": 13,
+      "text": " Power set\n A power set of a set A, denoted by P(A),\nis set of all subsets of A.\n E.g. If A = { 1, 2, 3 }, then, P(A) = { ∅ ,\n{1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3},{1, 2,\n3}}.\n Note: If number of elements in A is n, then the\nnumber of elements in the power set of A is 2\nn\n.\n We observe that n(A) = 3 and n(P (A)) = 2\n3\n= 8\n13\nCont……"
+    },
+    {
+      "page": 14,
+      "text": " Equal Sets\n Two sets A and B are said to be equal iff\nA ⊆ B and B ⊆ A.\ni.e., A = B  (A ⊆ B) ٨ (B ⊆ A)\n E.g. A={1,3,5,8} and B={1,8,5,3} Then\nA=B\n14\nCont……"
+    },
+    {
+      "page": 15,
+      "text": " Disjoint Set\n Two set A and B are called disjoint if and\nonly if ,A and B have no element in\ncommon.\n Example\n A={1,2,3} B={5,7,9} C={3,4}\n A∩B= ∅ A∩C= ∅ B∩C= ∅\n A and B are disjoint and B and C also, but\nA and C are not disjoint.\n15\nCont……"
+    },
+    {
+      "page": 16,
+      "text": "\n16\nCont……"
+    },
+    {
+      "page": 17,
+      "text": " Union of two sets\n The union of two sets A and B is the\nset of all elements which belong to\neither A or B or both.\n It is denoted by A U B.\n Thus A U B = {x / x Є A or x Є B}\n For example\n if A = {1, 2, 3} and B = {2, 4, 6}, then\nA U B = {1, 2, 3, 4, 6}.\n17\nOperations on Sets"
+    },
+    {
+      "page": 18,
+      "text": " Intersection of two sets\n The intersection of two sets A and B is\nthe set of all elements which belong to\nboth A and B.\n it is denoted by A∩B\n Thus A∩B = {x / x Є A and x Є B}\n For example, if A = {1, 2, 3} and B= {2,\n4, 6} Then A ∩B = {2}\n18\nCont……"
+    },
+    {
+      "page": 19,
+      "text": "\n19\nCont……"
+    },
+    {
+      "page": 20,
+      "text": " Symmetric difference\n The symmetric difference or Boolean sum of two\nsets A and B is the difference set between A U B\nand A ∩ B.\n It is denoted by A + B (or) A ⊕ B.\n Thus A+ B = (A U B) – (A ∩ B) = {x / x Є(AU B)\nand x ∉ (A ∩ B)} = (A – B) U (B – A)\n Example\n If A = {1, 2, 3} and B = {2, 4, 6} Then A U B = {1, 2,\n3, 4, 6} and A ∩ B = {2} So that, A+ B = {1, 3, 4, 6}\n20\nCont……"
+    },
+    {
+      "page": 21,
+      "text": " Cartesian product\n The Cartesian product of two sets A and B is the set of\nall ordered pairs (a, b) where a Є A and b Є B.\n It is denoted by A X B.\n Thus A X B = {(a, b) / a Є A and b Є B}\n Let A = {1, 2} and B = {x, y, z} then\n A X B = {(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)}\n B X A = {(x, 1), (x, 2), (y, 1), (y, 2), (z, 1), (z, 2)}\n A X A = {(1, 1), (1, 2), (2, 1), (2, 2)}\n B X B = {(x, x), (x, y), (x, z), (y, x), (y, y), (y, z), (z, x),\n(z, y), (z, z)}\n21\nCont……"
+    },
+    {
+      "page": 22,
+      "text": "22\nSet Identities"
+    },
+    {
+      "page": 23,
+      "text": "23\nCont……"
+    },
+    {
+      "page": 24,
+      "text": "\n24\nCont……\nIdentity Laws\nComplement Laws\nDouble Complement Law"
+    },
+    {
+      "page": 25,
+      "text": "Thank You\n25"
+    }
+  ]
+}

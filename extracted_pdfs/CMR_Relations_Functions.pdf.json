@@ -1,0 +1,135 @@
+{
+  "file": "CMR_Relations_Functions.pdf",
+  "numPages": 32,
+  "totalChars": 12261,
+  "pages": [
+    {
+      "page": 1,
+      "text": "RELATIONS AND FUNCTIONS\n1\nC.Mohanraja, M Sc., MSc(M).,M Tech., MBA., MPhil.,\nAssistant Professor in Computer Science,\nSt. Joseph’s College (Autonomous),\nTiruchirappallai-620 002."
+    },
+    {
+      "page": 2,
+      "text": " Relation\n Properties of relation in a set\n Relation Matrix and the Graph\nof a relation\n Equivalence relation\n Compatibility relation\n Composition of binary relations\n Functions\n Types of functions\n2\nTopics"
+    },
+    {
+      "page": 3,
+      "text": " Relationship between elements of sets is\nrepresented using a mathematical structure called\nrelation.\n The most intuitive way to describe the relationship is\nto represent in the form of ordered pair.\nDefinition :\nLet A and B be two sets. A binary relation from A\nto B is a subset of A x B.\n Note: If A, B and C are three sets, then a subset of\nAxBxC is known as ternary relation. Continuing this way\na subset of A\n1\nxA\n2\nx...xA\nn\nis known as n – ary relation.\n3\nIntroduction"
+    },
+    {
+      "page": 4,
+      "text": " Let A and B be two sets. Suppose R is a relation from A to\nB (i.e. R is a subset of A x B). Then, R is a set of ordered\npairs where each first element comes from A and each\nsecond element from B.\n Thus, we denote it with an ordered pair (a, b), where a\n∊ A and b ∈ B.\n ie.,R={(a,b)/ a ∊ A and b ∈ B}\n We also denote the relationship with a R b, which is read\nas “a related to b”.\n4\nCont……"
+    },
+    {
+      "page": 5,
+      "text": " Consider the following example :\n A={Mohan, Charles, David, Ravi}\n B={Kavitha, Marry, Chithra}\n Suppose Kavitha has two brothers Mohan and\nCharles, Marry has one brother David, and Chitra has\none brother Ravi.\n If we define a relation R \" is a brother of\" between the\nelements of A and B then clearly.\n Mohan R Kavitha, Charles R Kavitha, David R Marry,\nRavi R Chitra.\n After omitting R between two names these can be\nwritten in the form of ordered pairs as :\n (Mohan, Kavitha), (Charles, Kavitha), (David, Marry),\n(Ravi, Chitra).\n5\nCont……"
+    },
+    {
+      "page": 6,
+      "text": " The above information can also be written in the form\nof a set R of ordered pairs as\n R= {(Mohan, Kavitha), (Charles, Kavitha), (David,\nMarry), (Ravi, Chitra)}\n Clearly R ⊆ AxB, i.e.R={(a,b)/a ∊ A and b ∊ B }\n Domain and Range of a Relation\n If R is a relation between two sets then the set of its\nfirst elements (components) of all the ordered pairs\nof R is called Domain and set of 2nd elements of all\nthe ordered pairs of R is called range, of the given\nrelation.\n Consider previous example given above.\n Domain = {Mohan, Charles, David, Ravi}\n Range = {Kavitha, Marry, Chitra}\n6\nCont……"
+    },
+    {
+      "page": 7,
+      "text": " reflexive\n symmetric\n transitive\n irreflexive\n anti symmetric\n asymmetric\n equivalence relation\n7\nP ROPERTIES OF RELATION IN A SET"
+    },
+    {
+      "page": 8,
+      "text": "Definition:\nA binary relation R in a set X is reflexive if x R x, for\nevery x Є X\n That is (x, x) Є R\nExample:\nIf R\n1\n= {(1, 1), (1, 2), (2, 2), (2, 3), (3, 3)} be a relation\non A = {1, 2, 3}, then R\n1\nis a reflexive relation, since for\nevery x ∈ A, (x, x) ∈ R\n1\n.\n8\nReflexive"
+    },
+    {
+      "page": 9,
+      "text": "Definition:\nA relation R in a set X is symmetric if x R y, then y\nR x for every x and y in X.\nExample:\nIf R\n3\n= {(1, 1), (1, 2), (1, 3), (2, 2), (2, 1), (3, 1)} be a\nrelation on A = {1, 2, 3}, then R\n3\nis a symmetric relation.\n9\nSymmetric"
+    },
+    {
+      "page": 10,
+      "text": "Definition\nA relation R in a set X is transitive if, for every x,\ny, and z are in X, whenever x R y and y R z , then x R\nz. That is (x,z) ∊R.\nExample:\nLet A = {a, b, c, d} and R be defined as follows: R =\n{(a, b), (d, b), (b, d), (a, d), (b, c), (d, c)}. Here R is\ntransitive relation on A.\n10\nTransitive"
+    },
+    {
+      "page": 11,
+      "text": "Definition\nA relation R in a set X is irreflexive if, for every x Є X\n, (x, x) ∉ X.\nExample:\nLet A be a set of positive integers and R be a relation\non it defined as, a R b if “a is less than b”. Then, R is an\nirreflexive relation, as a is not less than itself for any\npositive integer a.\n11\nirreflexive"
+    },
+    {
+      "page": 12,
+      "text": "Definition\nA relation R in a set x is anti symmetric if , for\nevery x and y in X, whenever x R y and y R x,\nthen x = y.\nExample:\n The relation “less than or equal to (≤)”, is an anti-\nsymmetric relation.\n Let A = {1, 2, 3, 4} and R be defined as: R = {(1, 1), (2,\n2), (3, 3), (4, 4)}. Here R is antisymmetric relation.\n12\nAnti symmetric"
+    },
+    {
+      "page": 13,
+      "text": "Definition:\nLet R be a relation defined from a set A to itself. For a,\nb ∈ A, if a R b, then b a , then R is said to be asymmetric\nrelation.\nExample:\n Let A = {a, b, c, d} and R be defined as: R = {(a, b), (b,\nc), (b, d), (c, d), (d, a)}. Here R is asymmetric relation.\n13\nasymmetric relation"
+    },
+    {
+      "page": 14,
+      "text": "Definition:\nLet R be a relation defined from a set A to itself. If R is\nreflexive, symmetric and transitive, then R is called as\nequivalence relation.\nExample:\nConsider the set L of lines in the Euclidean plane. Two\nlines in the plane are said to be related, if they are parallel\nto each other. This relation is an equivalence relation.\n14\nequivalence relation"
+    },
+    {
+      "page": 15,
+      "text": " Relation Matrix : A relation R from a finite set X to a\nfinite set Y can be represented by a matrix is called\nthe relation matrix of R.\n Let X = {x\n1\n, x\n2\n, ..., x\nm\n} and Y = {y\n1\n, y\n2\n, ..., y\nn\n} be finite\nsets containing m and n elements, respectively, and R\nbe the relation from A to B. Then R can be\nrepresented by an m × n matrix M\nR\n= [r\nij\n], which is\ndefined as follows:\n15\nRelation Matrix and the Graph of a relation"
+    },
+    {
+      "page": 16,
+      "text": "Example:\n Let A = {1, 2, 3, 4} and B = {b\n1\n, b\n2\n, b\n3\n}. Consider the relation\nR = {(1, b\n2\n), (1, b\n3\n), (3, b\n2\n), (4, b\n1\n), (4, b\n3\n)}. Determine the\nmatrix of the relation.\nSolution:\n A = {1, 2, 3, 4}, B = {b\n1\n, b\n2\n, b\n3\n}.\n Relation R = {(1, b\n2\n), (1, b\n3\n), (3, b\n2\n), (4, b\n1\n), (4, b\n3\n)}.\nMatrix of the relation R is written as\n That is M\nR\n=\n16\nCont……"
+    },
+    {
+      "page": 17,
+      "text": "Graph of a Relation :\n A relation can also be represented pictorially by\ndrawing its graph.\n Let R be a relation in a set X = {x\n1\n, x\n2\n, ..., x\nm\n}. The\nelements of X are represented by points or circles\ncalled nodes.\n These nodes are called vertices. If (x\ni\n, x\nj\n) ∈ R, then\nwe connect the nodes xi and xj by means of an arc\nand put an arrow on the arc in the direction from xi\nto x\nj\n. This is called an edge.\n If all the nodes corresponding to the ordered pairs in\nR are connected by arcs with proper arrows, then we\nget a graph of the relation R.\n17\nCont……"
+    },
+    {
+      "page": 18,
+      "text": "Example:\nLet X = {1, 2, 3, 4} and R={(x, y)| x > y}. Draw the graph of\nR and also give its matrix.\nSolution:\nR = {(4, 1), (4, 3), (4, 2), (3, 1), (3, 2), (2, 1)}.\nThe graph of R and the matrix of R are\n18\nCont……"
+    },
+    {
+      "page": 19,
+      "text": "Definition:\n A relation R in S is said to be a compatibility relation if it\nis reflexive and symmetric.\n Clearly, all equivalence relations are compatibility\nrelations.\n A compatibility relation is sometimes denoted by ≈.\nExample: Let X = {ball, bed, dog, let, egg}, and let the\nrelation R be given by R = {(x, y)| x, y ∈ X ∧ xRy if x and y\ncontain some common letter}.\n Then R is a compatibility relation, and x, y are called\ncompatible if xRy.\n Note: ball≈bed, bed≈egg. But ball ≉ egg. Thus ≈ is not\ntransitive.\n19\ncompatibility relation"
+    },
+    {
+      "page": 20,
+      "text": " Let R be a relation from X to Y and S be a relation\nfrom Y to Z. Then the relation R o S is given by\n R o S = {(x, z) / x ∊ X ∧ z ∊ Z ∧ y ∊ Y such that (x, y) ∈ R\n∧ (y, z) ∈ S)} is called the composite relation of R and S.\n The operation of obtaining R o S is called the\ncomposition of relations.\n Example1: Let R = {(1, 2), (3, 4), (2, 2)} and\nS = {(4, 2), (2, 5), (3, 1),(1,3)} Then\nR o S = {(1, 5), (3, 2), (2, 5)} and\nS o R = {(4, 2), (3, 2), (1, 4)}\nIt is to be noted that R o S ≠ S o R.\nAlso Ro(S o T) = (R o S) o T = R o S o T\n20\nComposition of binary relations"
+    },
+    {
+      "page": 21,
+      "text": "Example2: Let R = {(1, 2), (3, 4), (2, 2)} and S = {(4, 2),\n(2, 5), (3, 1), (1, 3)}. Find R ◦ S, S ◦ R, R ◦ (S ◦ R), (R ◦ S) ◦\nR, R ◦ R, S ◦ S, and (R ◦ R) ◦ R.\nSolution:\nGiven R = {(1, 2), (3, 4), (2, 2)} and S = {(4, 2), (2, 5), (3, 1),\n(1, 3)}.\n R ◦ S = {(1, 5), (3, 2), (2, 5)}\n S ◦ R = {(4, 2), (3, 2), (1, 4)} ≠ R ◦ S\n (R ◦ S) ◦ R = {(3, 2)}\n R ◦ (S ◦ R) = {(3, 2)} = (R ◦ S) ◦ R\n R ◦ R = {(1, 2), (2, 2)}\n R ◦ R ◦ S = {(4, 5), (3, 3), (1, 1)}\n21\nCont……"
+    },
+    {
+      "page": 22,
+      "text": " A function is a special case of relation.\nDefinition: Let X and Y be any two sets. A relation f\nfrom X to Y is called a function if for every x ∈ X, there is\na unique element y ∈ Y such that (x, y) ∈ f.\nExample: Let X = {1, 2, 3}, Y = {p, q, r} and f = {(1, p), (2,\nq), (3, r)} then f(1) = p, f(2) = q, f(3) = r. Clearly f is a\nfunction from X to Y .\n22\nFunctions"
+    },
+    {
+      "page": 23,
+      "text": " Domain and Range of a Function: If f : X → Y is a\nfunction, then X is called the Domain of f and the set Y\nis called the codomain of f.\n The range of f is defined as the set of all images under\nf. It is denoted by f(X) = {y| for some x in X, f(x) = y}\nand is called the image of X in Y . The Range f is also\ndenoted by R\nf\n.\n Example: If the function f is defined by f(x)=x\n2\n+ 1 on\nthe set {−2, −1, 0, 1, 2}, find the range of f.\nSolution: f(−2) = (−2)\n2\n+ 1 = 5 f(−1) = (−1)\n2\n+ 1 = 2\nf(0) = 0 + 1 = 1\nf(1) = 1 + 1 = 2\nf(2) = 4 + 1 = 5\nTherefore, the range of f = {1, 2, 5}.\n23\nCont……"
+    },
+    {
+      "page": 24,
+      "text": " One-to-one(Injective): A mapping f : X → Y is called\none-to-one if distinct elements of X are mapped into\ndistinct elements of Y ,\n i.e., f is one-to-one if x1 ≠ x2 ⇒ f(x1) ≠ f(x2) or equivalently\nf(x1) = f(x2) ⇒ x1 = x2 for x1, x2 ∈ X.\nTypes of Functions"
+    },
+    {
+      "page": 25,
+      "text": " Onto(Surjective): A mapping f : X → Y is called onto\nif the range set R\nf\n= Y .\n If f : X → Y is onto, then each element of Y is f-image\nof atleast one element of X.\n i.e., {f(x) : x ∈ X} = Y .\n If f is not onto, then it is said to be into.\n25\nCont……"
+    },
+    {
+      "page": 26,
+      "text": " Bijection or One-to-One, Onto:\nA mapping f : X → Y is called one-to-one, onto or\nbijective if it is both one-to-one and onto. Such a\nmapping is also called a one-to-one correspondence\nbetween X and Y .\n26\nCont……"
+    },
+    {
+      "page": 27,
+      "text": " Identity function:\nLet X be any set and f be a function such that f : X\n→ X is defined by f(x) = x for all x ∈ X. Then, f is called\nthe identity function or identity transformation on X. It\ncan be denoted by I or Ix.\n Inverse Functions:\nA function f : X → Y is aid to be invertible of its\ninverse function f−1 is also function from the range of f\ninto X.\nNote: A function f : X → Y is invertible ⇔ f is one-to-\none and onto.\n27\nCont……"
+    },
+    {
+      "page": 28,
+      "text": " Constant Functions:\nA mapping f: R → b is called a constant mapping if,\nfor all a ∈ A, f (a) = b, a fixed element.\nFor example f: Z → Z given by f(x) = 0, for all x ∈ Z is a\nconstant mapping.\nComposition of Functions:\n Let f : X → Y and g : Y → Z be two functions. Then the\ncomposition of f and g denoted by g ◦ f, is the function\nfrom X to Z defined as (g ◦ f)(x) = g(f(x)), for all x ∈ X.\nExample 1: Let X = {1, 2, 3}, Y = {p, q} and Z = {a, b}.\nAlso let f : X → Y be f = {(1, p), (2, q), (3, q)} and g : Y →\nZ be given by g = {(p, b), (q, b)}. Find g ◦ f.\nSolution:\ng ◦ f = {(1, b), (2, b), (3, b)}.\n28\nCont……"
+    },
+    {
+      "page": 29,
+      "text": " Example2: Let X = {1, 2, 3} and f, g, h and s be the\nfunctions from X to X given by f = {(1, 2), (2, 3), (3, 1)} g\n= {(1, 2), (2, 1), (3, 3)} h = {(1, 1), (2, 2), (3, 1)}\ns = {(1, 1), (2, 2), (3, 3)} Find f ◦ f; g ◦ f; f ◦ h ◦ g; s ◦ g; g ◦\ns; s ◦ s; and f ◦ s.\nSolution:\nf ◦ g = {(1, 3), (2, 2), (3, 1)}\ng ◦ f = {(1, 1), (2, 3), (3, 2)} ≠ f ◦ g\nf ◦ h ◦ g = f ◦ (h ◦ g) = f ◦ {(1, 2), (2, 1), (3, 1)} = {(1, 3), (2, 2), (3,\n2)}\ns ◦ g = {(1, 2), (2, 1), (3, 3)} = g\ng ◦ s = {(1, 2), (2, 1), (3, 3)} ∴ s ◦ g = g ◦ s = g\ns ◦ s = {(1, 1), (2, 2), (3, 3)} = s\nf ◦ s = {(1, 2), (2, 3), (3, 1)} Thus, s ◦ s = s, f ◦ g ≠g ◦ f,\ns ◦ g = g ◦ s = g and h ◦ s = s ◦ h = h.\n29\nCont……"
+    },
+    {
+      "page": 30,
+      "text": " Example3: Let f(x) = x + 2, g(x) = x − 2 and h(x)\n= 3x for x ∈ R, where R is the set of real\nnumbers. Find g ◦ f; f ◦ g; f ◦ f; g ◦ g; f ◦ h; h ◦ g; h ◦\nf; and f ◦ h ◦ g.\nSolution: f : R → R is defined by f(x) = x + 2 f: R →\nR is defined by g(x) = x − 2 h : R → R is defined by\nh(x) = 3x\ng ◦ f : R → R Let x ∈ R. Thus, we can write (g ◦ f)(x)\n= g(f(x)) = g(x + 2) = x + 2 − 2 = x\n∴ (g ◦ f)(x) = {(x, x)| x ∈ R}\n(f ◦ g)(x) = f(g(x)) = f(x − 2) = (x − 2) + 2 = x\n∴ f ◦ g = {(x, x)| x ∈ R}\n(f ◦ f)(x) = f(f(x)) = f(x + 2) = x + 2 + 2 = x + 4\n∴ f ◦ f = {(x, x + 4)| x ∈ R} 30\nCont……"
+    },
+    {
+      "page": 31,
+      "text": "(g ◦ g)(x) = g(g(x)) = g(x − 2) = x − 2 − 2 = x − 4\n⇒ g ◦ g = {(x, x − 4)| x ∈ R}\n(f ◦ h)(x) = f(h(x)) = f(3x) = 3x + 2\n∴ f ◦ h = {(x, 3x + 2)| x ∈ R}\n(h ◦ g)(x) = h(g(x)) = h(x − 2) = 3(x − 2) = 3x − 6\n∴ h ◦ g = {(x, 3x − 6)| x ∈ R}\n(h ◦ f)(x) = h(f(x)) = h(x + 2) = 3(x + 2) = 3x + 6\n∴ h ◦ f = {(x, 3x + 6)| x ∈ R}\n(f ◦ h ◦ g)(x) = [f ◦ (h ◦ g)](x) f(h ◦ g(x)) = f(3x − 6) = 3x − 6 +\n2 = 3x − 4\n∴ f ◦ h ◦ g = {(x, 3x − 4)| x ∈ R}.\n31\nCont……"
+    },
+    {
+      "page": 32,
+      "text": "Thank You\n32"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "file": "KM_AutomataU-4.pdf",
+  "numPages": 44,
+  "totalChars": 5943,
+  "pages": [
+    {
+      "page": 1,
+      "text": "AUTOMATA THEORY\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 2,
+      "text": "HISTORY\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 3,
+      "text": "HISTORY…\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 4,
+      "text": "Finite Automata\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 5,
+      "text": "Applications of Finite Automata\n Text search\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 6,
+      "text": "AUTOMATA\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 7,
+      "text": "AUTOMATA\n DFA- Deterministic Finite Automation\n NFA- Non-deterministic Finite Automation\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 8,
+      "text": "DFA(definition)\nM=(Q, ∑, δ , q\n₀\n, F)\nwhere,\nQ - is a set of finite States\n∑- set of input symbols.(input alphabets)\nq\n₀\n- initial states.\nF - set of final states.\nδ - Q * Ʃ Q\nThis is called “5 –tuple” form\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 9,
+      "text": "Example: Fig. 1 : machine\nSTART\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 10,
+      "text": "Convert the following FA into diagrammatic and\ntabular format.\nGiven 5 –tuple form:\nM=(Q, ∑ , δ , q ₀ , F)\nwhere Q={q ₀ , q ₁ , q ₂ , q ₃ }\n∑=[0,1]\nq ₀ =initial state\nF={q ₀ }\nSolution:\ndiagrammatic form\nTransient notation:\nδ( q ₀ ,0)=q ₁ δ( q ₀ ,1)=q ₂\nδ( q ₁ ,0)=q ₀ δ( q ₁ ,1)=q ₃\nδ( q ₂ ,0)=q ₃ δ( q ₂ ,1)=q ₀\nδ( q ₃ ,0)=q ₂ δ( q ₃ ,1)=q ₁\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 11,
+      "text": "Example(contd..,)\nState Table:\nInputs\nSymbols\nδ 0 1\nq ₀ q ₁ q ₂\nq ₁ q ₀ q ₃\nq ₂ q ₃ q ₀\nq ₃ q ₂ q ₁\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 12,
+      "text": "Problem:\n1. Check Whether 0110 is accepted or\nrejected:\nSolution:\nδ( q ₀ ,0)=q ₁\nδ( q ₁ ,1)= q ₃\nδ( q ₃ ,1)= q ₁\nδ( q ₁ ,0)= q ₀\nЄ F\nTherefore, 0110 is accepted.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 13,
+      "text": "2 .Check Whether 101 is accepted or rejected:\nSolution:\nδ( q ₀ , 1 )=q ₂\nδ( q ₂ , 0 )= q ₃\nδ( q ₃ , 1 )= q ₁\nЄ F\nTherefore, 101 is rejected.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 14,
+      "text": "Language accepted by machine M (L(M))\nGiven:\nM=(Q, ∑ , δ , q ₀ , F) is the machine, x is the\nstring(word) then the language accepted by the\nmachine , L(M)={ x | δ ( q ₀ , x) = q Є F }\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 15,
+      "text": "Example 3. Derive the language accepted by the machine,\nand check whether 1001 is accepted or not.\nSolution:\nLanguage accepted by the machine,\nL(M)= {x | x consist of even no. of 0’s and even no. of 1’s}.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 16,
+      "text": "Non-deterministic Finite Automation (NFA)\nDefinition:\nM=(Q, ∑ , δ , q ₀ , F )\nwhere,\nQ - finite no. of states\n∑ - finite no. of Inputs\nδ - is a function - (Q X ∑) 2\nQ\nq ₀ - Starting State\nF – final state.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 17,
+      "text": "Fig.2 :\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 18,
+      "text": "Ex: 1 check whether 1010 accept or not\nSolution:\nδ ( q ₀ ,1) = {(q ₀ ,q ₃ )}\nδ ({ q ₀ ,q ₃ },0) = δ (( q ₀ ,0) U δ( q ₃ ,0))\n= {q ₀ , q ₁ } U ɸ = {q ₀ ,q ₁ }\nδ ({ q ₀ ,q ₁ },1) = δ(( q ₀ ,1) U (q ₁ ,1))\n= {q ₀ ,q ₃ } U ɸ = {q ₀ ,q ₃ }\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 19,
+      "text": "Contd..,\nδ( {q ₀ ,q ₃ }, 0 )= δ ( q ₀ , 0 ) U δ ( q ₃ , 0 )\n={q ₀ ,q ₁ } U ɸ = {q ₀ ,q ₁ }\nδ ( q ₀ , 1010 ) = {q ₀ ,q ₁ } Є F i.e q\n2\n,q\n4\nTherefore, L(M)={x | δ ( q ₀ ,x ) n F ≠ ɸ }\nSo 1010 is rejected.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 20,
+      "text": "Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 21,
+      "text": "Regular Expression\nDefinition:\n ɸ is a Regular Expression denoting an Empty Set { }.\n Є is a Regular Expression denoting a Set { Є }.\n „a‟ is a Regular Expression denoting a Set {a}.\n If r and s is a Regular Expression denoting a Set R and\nS then (r+s), (rs), r* are Regular Expression denoting\nRUS, R.S, R*S respectively.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 22,
+      "text": "Example:\n0 = {0}\n0* = { Є , 0 , 00 , 000 , …..}\n0\n+\n= {0 , 00 , 000 , ….}\n0\n+\n= 00* = 0*0\nDefinition:\n∞\nL\n*\n= U L\ni\ni=0\n∞\nL\n+\n= U L\ni\ni=1 Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 23,
+      "text": "Example:\n1. L1 = { 10 , 1 }\nL2 = { 011 , 11} Find L1 . L2 = ?\nSolution:\nL1 . L2 ={10 011, 1011, 111}\n2. (0+1)* = { Є , 0 , 1 , 00 , 10 , 01 ,…….}\nHome work:\n3. (0+1)* 00 (0+1)* -- It contains 2 consecutive zero.\n4. (1+0)*\n5. (0+ Є ) ( 1 + 10 )*\n6. 1* 2* 3* …..\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 24,
+      "text": "1. R . E => NFA with Є .\n2. NFA with Є => NFA without Є .\n3. NFA without Є => DFA.\n4. DFA => R . E\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 25,
+      "text": "Regular Expression\nЄ\nɸ\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 26,
+      "text": "r\n1\n. r\n2\nЄ Є\nЄ Є\nr\n1\n+ r\n2\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 27,
+      "text": "r\n1\n* ={ Є , r, rr ,…..}\nЄ Є\nЄ\nЄ\nЄ Є Є\nЄ\nЄ\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 28,
+      "text": "Construct a NFA for a given R.E. :(a+b)*abb\n a+b :\nЄ\nЄ\nЄ\nЄ\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 29,
+      "text": "(a+b)*\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 30,
+      "text": "Є\nЄ\nЄ\nЄ\nЄ\nЄ\nЄ\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 31,
+      "text": "Home Work: 0 (0 + 1) * 1\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 32,
+      "text": "How to convert NFA with Є to NFA without Є\nGIVEN: M = ( Q , Σ ‚ δ , q ₀ ‚ F ) NFA with Є\nConstruct: M’= ( Q ’ , Σ ’ ‚ δ ’ , q ₀ ’ ‚ F ’ ) NFA without Є\nwhere Q ’ = Q ,\nΣ ’ = Σ ‚\nδ ’ (q ₁ ‚ a )= δ (q ₀ ‚ a ),\nq ₀ ’ = q ₀ ,\nF U {q ₀ } if Є – closure(q ₀ ) contains a\nF ‟= state of F.\nF otherwise.\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 33,
+      "text": "Convert the following NFA with Є to NFA without Є\nSolution:q\nTabular format: ₀\nq ₁\nq ₂\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 34,
+      "text": "δ( q ₀ , 0 ) = δ( q ₀ , Є 0 Є )\nЄ\n= { q ₀ ‚q ₁ ‚q ₂ }\n0\n= {q\n0\n}\nЄ\n= { q ₀ ‚q ₁ ‚q ₂ }\nSimilarly We can derive for all other.\nδ( q ₀ , 1 ) = δ( q ₀ , Є 1 Є )\nЄ\n= { q ₀ ‚q ₁ ‚q ₂ }\n1\n= {q ₁ }\nЄ\n= { q ₁ ‚q ₂ }\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 35,
+      "text": "Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 36,
+      "text": "Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 37,
+      "text": "Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 38,
+      "text": "Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 39,
+      "text": "Construct DFA(M') from NFA(M):\nM ' = ( Q', ∑'‚ δ'‚ q ₀ ', F' )\nwhere\nQ' = 2\nQ\n∑' = ∑\nq ₀ = [q ₀ ]\nF' = set of all states in Q' containing a final\nstatement of M.\nδ' ( [q ₁ ‚ q ₂ ‚ ….. , q і ] , a) = [P ₁ , P ₂ , …. , P\nj\n]\nδ' ( {q ₁ ‚ q ₂ ‚ ….. , q і } , a) = {P ₁ , P ₂ , …. , P\nj\n}\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 40,
+      "text": "Problem:\nConstruct DFA:\nGiven: NFA\nM = ( Q, ∑‚ δ‚ q ₀ , F )\nwhere\nQ={ q ₀ ‚ q ₁ }\n∑={ 0‚ 1 }\nF={ q ₁ }\nδ 0 1\nq ₀\nq ₁\n{q ₀ ,q ₁ } {q ₁ }\nΦ {q ₀ ,q ₁ }\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 41,
+      "text": "Required DFA:\nM ' = ( Q', ∑' ‚ δ'‚ q ₀ ', F' )\nwhere\nQ' = 2\nQ\ni.e., ={ Φ‚ [ q ₀ ]‚ [q ₁ ]‚ [q ₀ ‚q ₁ ] }\n∑' = ∑ ={ 0, 1 }\nq ₀ ' = [q ₀ ]\nF' = {[q ₁ ]‚ [q ₀ ‚q ₁ ]}\nδ ' = Q X ∑\nδ '\n0 1\nΦ Φ Φ\n[q ₀ ] [q ₀ ‚q ₁ ] [q ₀ ]\n[q ₁ ] Φ [q ₀ ‚q ₁ ]\n[q ₀ ‚q ₁ ] [q ₀ ‚q ₁ ] [q ₀ ‚q ₁ ] Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 42,
+      "text": "Prove: L (M) = L (M')\nL(M) L(M')\nL(M') С L(M)\nX Є L(M) => x Є L(M')\n{x | δ ( q ₀ , x) n F = Φ } {x | δ ( q ₀ ', x) Є F ۥ }\nCompiled by Prof K Maheswaran"
+    },
+    {
+      "page": 43,
+      "text": "Compiled by Prof K Maheswaran"
+    },
+    {
+      "page": 44,
+      "text": "Compiled by Prof K Maheswaran"
+    }
+  ]
+}

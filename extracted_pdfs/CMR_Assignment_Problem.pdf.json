@@ -1,0 +1,79 @@
+{
+  "file": "CMR_Assignment_Problem.pdf",
+  "numPages": 18,
+  "totalChars": 5231,
+  "pages": [
+    {
+      "page": 1,
+      "text": "A SSIGNMENT P ROBLEM\n1\nC.Mohanraja, M Sc., MSc(M).,M Tech., MBA., MPhil.,\nAssistant Professor in Computer Science,\nSt. Joseph’s College (Autonomous),\nTiruchirappallai-620 002."
+    },
+    {
+      "page": 2,
+      "text": "Hungarian Method\n2"
+    },
+    {
+      "page": 3,
+      "text": " The assignment problem is a special type\nof transportation problem\n The objective is to minimize the cost or\ntime of completing a number of jobs by a\nnumber of persons.\n The assignment model is useful in solving\nproblems such as, assignment of machines\nto jobs, assignment of salesmen to sales\nterritories, travelling salesman problem,\netc.\n3\nIntroduction"
+    },
+    {
+      "page": 4,
+      "text": "Step1:\nIdentify the minimum element in each row and\nsubtract it from every element of that row.\nStep2:\nIdentify the minimum element in each column and\nsubtract it from every element of that column.\nStep3:\nMake the assignments for the reduced matrix\nobtained from steps 1 and 2 in the following way:\n For each row or column with a single zero value cell\nthat has not be assigned or eliminated, box that zero\nvalue as an assigned cell.\n4\nA LGORITHM"
+    },
+    {
+      "page": 5,
+      "text": " For every zero that becomes assigned, cross out (X) all\nother zeros in the same row and the same column.\n If for a row and a column, there are two or more zeros\nand one cannot be chosen by inspection, then you are\nat liberty to choose the cell arbitrarily for assignment.\n The above process may be continued until every zero\ncell is either assigned or crossed (X).\nStep 4:\nAn optimal assignment is found, if the number of\nassigned cells equals the number of rows (and columns).\nIn case you have chosen a zero cell arbitrarily, there\nmay be alternate optimal solutions. If no optimal\nsolution is found, go to step 5.\n5\nCont……"
+    },
+    {
+      "page": 6,
+      "text": "Step5:\nDraw the minimum number of vertical and\nhorizontal lines necessary to cover all the zeros in the\nreduced matrix obtained from step 3 by adopting the\nfollowing procedure:\n Mark all the rows that do not have assignments.\n Mark all the columns (not already marked) which\nhave zeros in the marked rows.\n Mark all the rows (not already marked) that have\nassignments in marked columns.\n Repeat steps 5 (i) to (iii) until no more rows or\ncolumns can be marked.\n Draw straight lines through all unmarked rows and\nmarked columns.\n6\nCont……"
+    },
+    {
+      "page": 7,
+      "text": "Step6:\nSelect the smallest element from all the uncovered\nelements. Subtract this smallest element from all the\nuncovered elements and add it to the elements, which lie\nat the intersection of two lines. Thus, we obtain another\nreduced matrix for fresh assignment.\nStep7:\nGo to step 3 and repeat the procedure until you\narrive at an optimal assignment.\n7\nCont……"
+    },
+    {
+      "page": 8,
+      "text": "1)Solve the following Assignment Problem for Minimization\n8\nCont……\nJob\nPerson 1 2 3 4\nA 20 25 22 28\nB 15 18 23 17\nC 19 17 21 24\nD 25 23 24 24"
+    },
+    {
+      "page": 9,
+      "text": "9\nCont……\nSolution:\nStep 1:\n Identify the minimum element in each row\nand subtract it from every element of that\nrow. The result is shown in the following table.\nJob\nPerson 1 2 3 4\nA 0 5 2 8\nB 0 3 8 2\nC 2 0 4 7\nD 2 0 1 1"
+    },
+    {
+      "page": 10,
+      "text": "Step 2:\nIdentify the minimum element in each column\nand subtract it from every element of that column.\n10\nCont……\nJob\nPerson 1 2 3 4\nA 0 5 1 7\nB 0 3 7 1\nC 2 0 3 6\nD 2 0 0 0"
+    },
+    {
+      "page": 11,
+      "text": "Step 3:\nMake the assignments for the reduced matrix\nobtained from steps 1 and 2 in the following way:\n For each row or column with a single zero value cell\nthat has not be assigned or eliminated, box that zero\nvalue as an assigned cell.\n For every zero that becomes assigned, cross out (X)\nall other zeros in the same row and the same column.\n If for a row and a column, there are two or more zeros\nand one cannot be chosen by inspection, choose the\ncell arbitrarily for assignment.\n The above process may be continued until every zero\ncell is either assigned or crossed (X). 11\nCont……"
+    },
+    {
+      "page": 12,
+      "text": "Step 4:\n An optimal assignment is found, if the number of\nassigned cells equals the number of rows (and columns).\nIn case you have chosen a zero cell arbitrarily, there may\nbe alternate optimal solutions. If no optimal solution is\nfound, go to step 5.\n12\nCont……\nJob\nPerson 1 2 3 4\nA 5 1 7\nB 3 7 1\nC 2 3 6\nD 2"
+    },
+    {
+      "page": 13,
+      "text": "Step 5:\n Draw the minimum number of vertical and horizontal\nlines necessary to cover all the zeros in the reduced\nmatrix obtained from step 3 by adopting the following\nprocedure:\n Mark all the rows that do not have assignments.\n Mark all the columns (not already marked) which have\nzeros in the marked rows.\n Mark all the rows (not already marked) that have\nassignments in marked columns.\n Repeat steps 5 (ii) and (iii) until no more rows or\ncolumns can be marked.\n Draw straight lines through all unmarked rows and\nmarked columns.\n13\nCont……"
+    },
+    {
+      "page": 14,
+      "text": "14\nCont……"
+    },
+    {
+      "page": 15,
+      "text": "Step 6:\n Select the smallest element (i.e., 1) from all the\nuncovered elements. Subtract this smallest element\nfrom all the uncovered elements and add it to the\nelements, which lie at the intersection of two lines.\nThus, we obtain another reduced matrix for fresh\nassignment.\n15\nCont……\nJob\nPerson 1 2 3 4\nA 0 4 0 6\nB 0 2 6 0\nC 3 0 3 6\nD 3 0 0 0"
+    },
+    {
+      "page": 16,
+      "text": "16\nCont……\n Now again make the assignments for the reduced\nmatrix.\nFinal Table\nJob\nPerson 1 2 3 4\nA 4 6\nB 2 6\nC 3 3 6\nD 3"
+    },
+    {
+      "page": 17,
+      "text": " Since the number of assignments is equal to the\nnumber of rows (& columns), this is the optimal\nsolution.\n The total cost of assignment = A1 + B4 + C2 + D3\n Substituting values from original table:\n20 + 17 + 17 + 24 = Rs. 78.\n17\nCont……"
+    },
+    {
+      "page": 18,
+      "text": "Thank You\n18"
+    }
+  ]
+}

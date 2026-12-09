@@ -1,0 +1,99 @@
+{
+  "file": "CMR_Graphical_Method_-Special_cases.pdf",
+  "numPages": 23,
+  "totalChars": 8045,
+  "pages": [
+    {
+      "page": 1,
+      "text": "G RAPHICAL M ETHOD -S PECIAL CASES\n1\nC.Mohanraja, M Sc., MSc(M).,M Tech., MBA., MPhil.,\nAssistant Professor in Computer Science,\nSt. Joseph’s College (Autonomous),\nTiruchirappallai-620 002."
+    },
+    {
+      "page": 2,
+      "text": "Graphical Method-Special cases\n Unique optimal solution\n Multiple optimal solution\n Unbound optimal solution\n No feasible solution\n2"
+    },
+    {
+      "page": 3,
+      "text": " Feasible solution\n The set of values of decision variables Xj (j=1 2……n) which\nsatisfy all the constraints and non-negativity conditions of\nan LP problem simultaneously is said to be the feasible\nsolution to that linear programming problem.\n Infeasible solution\n The set of values of decision variables Xj (j=1 2……n) which\ndo not satisfy all the constraints and non-negativity\nconditions of an LP problem simultaneously is said to\nconstitute the infeasible solution to that linear\nprogramming problem.\n Basic solution\n For a set of m simultaneous equations in n variables, a\nsolution obtained by setting (n-m) variables equal to zero\nand solving for remaining m equations in m variables is\ncalled a basic solutions.\n3\nBasic Definition:"
+    },
+    {
+      "page": 4,
+      "text": " Non basic and basic variable\n The (n-m) variables whose values did not appear in this\nsolution are called non basic variable and the remaining m\nvariables are called basic variables.\n Basic feasible solution\n A feasible solution to an LP problem which is also the basic\nsolution is called the basic feasible solution. All basic\nvariables assume non-negative values.\nBasic feasible solutions are of two types,\n (a) Degenerate: A basic feasible solution is called\ndegenerate if value of at least one basic variable is zero.\n (b) Non-degenerate: A basic feasible solution is called non-\ndegenerate if values all m basic variables are non-zero and\npositive.\n4\nCont……"
+    },
+    {
+      "page": 5,
+      "text": " Optimum basic feasible solution\n A basic feasible solution which optimizes (Maximizes or\nMinimizes) the objective function value of the given LP\nproblem is called an optimum basic feasible solution.\n Unbounded solution\n A solution which increases or decreases the value of objective\nfunction of the LP problem indefinitely is called unbounded\nsolution.\n5\nCont……"
+    },
+    {
+      "page": 6,
+      "text": " The steps involved in the graphical method are as\nfollows.\n Step 1 Consider each inequality constraint as an\nequation.\n Step 2 Plot each equation on the graph as each will\ngeometrically represent a straight line.\n Step 3 Mark the region. If the inequality constraint\ncorresponding to that line is O then the region below\nthe line lying in the first quadrant (due to non-\nnegativity of variables) is shaded. For the inequality\nconstraint P sign, the region above the line in the first\nquadrant is shaded. The points lying in common\nregion will satisfy all the constraints simultaneously.\nThe common region, thus obtained, is called the\nfeasible region.\n6\nProcedure for solving LPP by Graphical Method:"
+    },
+    {
+      "page": 7,
+      "text": " Step 4 Assign an arbitrary value, say zero, for the\nobjective function.\n Step 5 Draw a straight line to represent the objective\nfunction with the arbitrary value (i.e., a straight line\nthrough the origin).\n Step 6 Stretch the objective function line till the\nextreme points of the feasible region. In the\nmaximization case, this line will stop farthest from the\norigin, passing through at least one corner of the feasible\nregion. In the minimization case, this line will stop\nnearest to the origin and passes through at least one\ncorner of the feasible region.\n Step 7 Find the coordinates of the extreme points\nselected in step 6 and find the maximum or minimum\nvalue of Z.\n7\nCont……"
+    },
+    {
+      "page": 8,
+      "text": "1)Solve the following linear programming problem\ngraphically:\nMaximise Z = 4x + y ... (1)\nsubject to the constraints:\nx + y ≤ 50 ... (2)\n3x + y ≤ 90 ... (3)\nx ≥ 0, y ≥ 0 ... (4)\n8\nGraphical Method-Special cases"
+    },
+    {
+      "page": 9,
+      "text": "Solution:\n The shaded region in Fig 1 is the feasible region\ndetermined by the system of constraints (2) to (4).\n We observe that the feasible region OABC is bounded.\nSo, we now use Corner Point Method to determine the\nmaximum value of Z.\n The coordinates of the corner points O, A, B and C are\n(0, 0), (30, 0), (20, 30) and (0, 50) respectively.\n9\nCont……"
+    },
+    {
+      "page": 10,
+      "text": " Now we evaluate Z at each corner point.\n Hence, maximum value of Z is 120 at the point (30, 0).\n10\nFig A\nCont……"
+    },
+    {
+      "page": 11,
+      "text": "1)Solve the following linear programming problem\ngraphically:\nMinimise Z = 200 x + 500 y ... (1)\nsubject to the constraints:\nx + 2y ≥ 10 ... (2)\n3x + 4y ≤ 24 ... (3)\nand x ,y ≥ 0 ... (4)\n11\nCase 1:UNIQUE OPTIMAL SOLUTION"
+    },
+    {
+      "page": 12,
+      "text": " The shaded region in Fig B is the feasible region ABC\ndetermined by the system of constraints (2) to (4), which\nis bounded.\n The coordinates of corner points A, B and C are (0,5),\n(4,3) and (0,6) respectively.\n Now we evaluate Z = 200x + 500y at these points.\nHence, minimum value of\nZ is 2300 attained at\nthe unique point (4, 3) . 12\nSolution\nFig B"
+    },
+    {
+      "page": 13,
+      "text": "13\nCase2:MULTIPLE OPTIMAL SOLUTION\n3) Solve by using graphical method\nMax Z = 4x\n1\n+ 3x\n2\nSubject to 4x\n1\n+ 3x\n2\n≤ 24\nx\n1\n≤ 4.5\nx\n2\n≤ 6\nand x\n1\n, x\n2\n≥ 0"
+    },
+    {
+      "page": 14,
+      "text": "Solution:\n The first constraint 4x\n1\n+ 3x\n2\n≤ 24, written\nin a form of equation 4x\n1\n+ 3x\n2\n= 24\nPut x\n1\n=0, then x\n2\n= 8\nPut x\n2\n=0, then x\n1\n= 6\n The coordinates are (0, 8) and (6, 0)\n The second constraint x\n1\n≤ 4.5, written in a\nform of equation x\n1\n= 4.5\n The third constraint x\n2\n≤ 6, written in a\nform of equation x\n2\n= 6\n14\nCont……"
+    },
+    {
+      "page": 15,
+      "text": " The corner points of feasible region are A, B, C and D.\n Max Z = 24, which is achieved at both B and C corner\npoints. It can be achieved not only at B and C but every\npoint between B and C.\n Hence the given problem has multiple optimal solutions.\n15\nCont……\nCorner points Corresponding\nvalue of Z= 4x\n1\n+ 3x\n2\nA (0, 6)\nB (1.5, 6)-\n(Solve the two\nequations 4x1+ 3x2 =\n24 and x2 = 6 to get\nthe coordinates)\nC (4.5, 2)-\n(Solve the two\nequations 4x1+ 3x2 =\n24 and x1 = 4.5 to get\nthe coordinates)\nD (4.5, 0)\nZ = 4(0) + 3(6) = 18\nZ = 4(1.5) + 3(6) = 24\nZ = 4(4.5) + 3(2) = 24\nZ = 4(4.5) + 3(0) = 18"
+    },
+    {
+      "page": 16,
+      "text": "4)Solve by graphical method\nMax Z = 3x\n1\n+ 5x\n2\nSubject to 2x\n1\n+ x\n2\n≥ 7\nx\n1\n+ x\n2\n≥ 6\nx\n1\n+ 3x\n2\n≥ 9\nand x\n1\n, x\n2\n≥ 0\n16\nCase 3:UNBOUNDED SOLUTION"
+    },
+    {
+      "page": 17,
+      "text": "Solution:\n The first constraint 2x\n1\n+ x\n2\n≥ 7, written in a form\nof equation 2x\n1\n+ x\n2\n= 7\nPut x\n1\n=0, then x\n2\n= 7\nPut x\n2\n=0, then x\n1\n= 3.5\nThe coordinates are (0, 7) and (3.5, 0)\n The second constraint x\n1\n+ x\n2\n≥ 6, written in a\nform of equation x\n1\n+ x\n2\n= 6\nPut x\n1\n=0, then x\n2\n= 6\nPut x\n2\n=0, then x\n1\n= 6\nThe coordinates are (0, 6) and (6, 0) 17\nCont……"
+    },
+    {
+      "page": 18,
+      "text": "18\nCont……\n The third constraint x1+ 3x2 ≥ 9, written in a form of\nequation x\n1\n+ 3x\n2\n= 9\nPut x\n1\n=0, then x\n2\n= 3\nPut x\n2\n=0, then x\n1\n= 9 The coordinates are (0, 3) and (9, 0)\nToordinates for the corner points\nCorner points Corresponding\nvalue of\nZ = 3x\n1\n+ 5x\n2\nA (0, 7)\nB (1, 5) (Solve the\ntwo equations\n2x 1 + x 2 = 7 and\nx 1 + x 2 = 6 to get\nthe coordinates)\nC (4.5, 1.5) (Solve\nthe two equations\nx 1 + x 2 = 6 and x 1 +\n3x 2 = 9 to get the\ncoordinates)\nD (9, 0)\nZ = 3(0) + 5(7) =\n35\nZ = 3(1) + 5(5) =\n28\nZ = 3(4.5) + 5(1.5)\n= 21\nZ = 3(9) + 5(0) =\n27"
+    },
+    {
+      "page": 19,
+      "text": " The corner points of feasible region are A, B, C\nand D.\n The values of objective function at corner points\nare 35, 28, 21 and 27.\n But there exists infinite number of points in the\nfeasible region which is unbounded.\n The value of objective function will be more\nthan the value of these four corner points i.e.\nthe maximum value of the objective function\noccurs at a point at ∞.\n Hence the given problem has unbounded\nsolution.\n19\nCont……"
+    },
+    {
+      "page": 20,
+      "text": "20\n5)Solve graphically\nMax Z = 3x\n1\n+ 2x\n2\nSubject to\nx\n1\n+ x\n2\n≤ 1\nx\n1\n+ x\n2\n≥ 3\nand x\n1\n, x\n2\n≥ 0\nCase 4:NO FEASIBLE SOLUTION"
+    },
+    {
+      "page": 21,
+      "text": "Solution\n The first constraint x\n1\n+ x\n2\n≤ 1, written in a\nform of equation x\n1\n+ x\n2\n= 1\nPut x\n1\n=0, then x\n2\n= 1\nPut x\n2\n=0, then x\n1\n= 1\nThe coordinates are (0, 1) and (1, 0)\n The first constraint x1+ x2 ≥ 3, written in a\nform of equation x\n1\n+ x\n2\n= 3\nPut x\n1\n=0, then x\n2\n= 3\nPut x\n2\n=0, then x\n1\n= 3\nThe coordinates are (0, 3) and (3, 0)\n21\nCont……"
+    },
+    {
+      "page": 22,
+      "text": " There is no common feasible region generated by two\nconstraints together i.e. we cannot identify even a\nsingle point satisfying the constraints.\n Hence there is no feasible solution.\n22\nCont……"
+    },
+    {
+      "page": 23,
+      "text": "Thank You\n23"
+    }
+  ]
+}

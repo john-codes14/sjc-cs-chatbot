@@ -1,0 +1,103 @@
+{
+  "file": "CMR_Transportation_Problem.pdf",
+  "numPages": 24,
+  "totalChars": 7551,
+  "pages": [
+    {
+      "page": 1,
+      "text": "T RANSPORTATION P ROBLEM\n1\nC.Mohanraja, M Sc., MSc(M).,M Tech., MBA., MPhil.,\nAssistant Professor in Computer Science,\nSt. Joseph’s College (Autonomous),\nTiruchirappallai-620 002."
+    },
+    {
+      "page": 2,
+      "text": "Finding Initial Basic\nFeasible Solution(IBFS)\n2"
+    },
+    {
+      "page": 3,
+      "text": " The transportation problem is a special type of linear\nprogramming problem.\n The objective is to minimize the cost of distributing a\nproduct from a number of sources to a number of\ndestinations.\nBasic Definition:\nFeasible Solution:\n A solution that satisfies the row and column sum\nrestrictions and also the non-negativity restrictions is\na feasible solution.\n3\nIntroduction"
+    },
+    {
+      "page": 4,
+      "text": "Basic Feasible Solution:\nA feasible solution of (m X n) transportation problem\nis said to be basic feasible solution, when the total number\nof allocations is equal to (m + n - 1).\nOptimal Solution:\nA feasible solution is said to be optimal solution\nwhen the total transportation cost will be the minimum\ncost.\nBalanced Transportation Problem:\nIf total supply = total demand then it is a balanced\ntransportation problem.\nThere will be (m + n - 1) basic independent variables\nout of (m x n) variables. 4\nCont……"
+    },
+    {
+      "page": 5,
+      "text": " North West Corner Rule(NWCR)\n Least Cost Method (or)Matrix Minimum Method(LCM)\n Vogel’s Approximation Method(VAM)\n5\nM ETHODS FOR FINDING AN INITIAL\nBASIC FEASIBLE SOLUTION :"
+    },
+    {
+      "page": 6,
+      "text": "(i) Formulate the given problem as LPP and set up the\nproblem in the tabular form known as transportation\ntable.\n(ii) Select the North-west (i.e., upper left) corner cell of the\ntable and allocate the maximum possible units between\nthe supply and demand requirements. During\nallocation, the transportation cost is completely\ndiscarded (not taken into consideration).\n(iii) Delete that row or column which has no values (fully\nexhausted) for supply or demand.\n(iv) (iv) Now, with the new reduced table, again select the\nNorth-west corner cell and allocate the available values.\n(v) Repeat steps (ii) and (iii) until all the supply and\ndemand values are zero.\n(vi) Obtain the initial basic feasible solution.\n6\nN ORTH W EST C ORNER R ULE (NWCR)"
+    },
+    {
+      "page": 7,
+      "text": " Example: Obtain an Initial Basic Feasible Solution to\nthe following transportation problem using the North-\nWest corner method.\n7\nCont……"
+    },
+    {
+      "page": 8,
+      "text": " Solution:\n Since ∑a\ni\n= ∑b\nj\n= 950, the given problem is a balanced\none. There exists a feasible solution to the\ntransportation problem which can be solved by North-\nWest corner method.\n The transportation table of the given problem contains\n12 cells. Select the North- West corner cell (1, 1) to\nmake the first allocation. The corresponding supply and\ndemand values are 250 and 200 respectively.\n Allocate the maximum possible value to satisfy the\ndemand from the supply, so allocate 200 to the cell (1,\n1) as shown below,\n8\nCont……"
+    },
+    {
+      "page": 9,
+      "text": " Now delete the column one which is exhausted and gives\na new reduced table as shown below\n From the above table after deleting row 1 it is given that,\n9\nCont……"
+    },
+    {
+      "page": 10,
+      "text": " From the above table after deleting column 2 it is\ngiven that,\n Finally, row 2 sources 3 is left allocate to destination\n3 and 4 satisfies the supply of 400.\n10\nCont……"
+    },
+    {
+      "page": 11,
+      "text": " The Initial Basic Feasible Solution using the North-\nWest corner method is shown below,\n The transportation cost\n=(200*11)+(50*13)+(175*18)+(125*14)+(125*13)+\n(250*10)\n= Rs.12,200 /- 11\nCont……"
+    },
+    {
+      "page": 12,
+      "text": "Steps\n(i) Select the smallest transportation cost cell available in\nthe entire table and allocate the supply and demand.\n(ii) Delete that row/column which has exhausted. The\ndeleted row/column must not be considered for further\nallocation.\n(iii) Again select the smallest cost cell in the existing table\nand allocate. (Note: In case, if there are more than one\nsmallest cost, select the cells where maximum\nallocation can be made)\n(iv) Obtain the initial basic feasible solution.\n12\nL EAST COST M ETHOD /\nM ATRIX M INIMA M ETHOD (LCM)"
+    },
+    {
+      "page": 13,
+      "text": " Example: Obtain an Initial Basic Feasible Solution to\nthe following transportation problem using the Least-\nCost method.\n13\nCont……"
+    },
+    {
+      "page": 14,
+      "text": " Solution: Since ∑a\ni\n= ∑b\nj\n= 950 the given problem is a\nbalanced one. There exists a feasible solution to the\ntransportation problem which can be solved by Least-\nCost method.\n The transportation table of the given problem contains\n12 cells. Select the minimum cost cell from the table (2,\n4) and (3, 4) cell which is a tie. If there is a tie, it is\npreferable to select a cell to which maximum allocation\ncan be made. In this case the maximum allocation is\n400 which is made in the cell (3, 4). The corresponding\nsupply and demand values are 250 and 400\nrespectively.\n Allocate the maximum possible value to satisfy the\ndemand from the supply, so allocate 250 to the cell (3,\n4) as shown below,\n14\nCont……"
+    },
+    {
+      "page": 15,
+      "text": " Now delete the column 4 which is exhausted and give\na new reduced table. Take again the next minimum\ncost value available in the table (1, 2) cell and allocate\nthe value of 200 as shown below,\n In the reduced table the minimum cost is 13 which\noccurs in two cells namely (1, 2) and (3, 3) the\nmaximum allocation may be done in (1, 2).\n15\nCont……"
+    },
+    {
+      "page": 16,
+      "text": " after deleting row 1 from the above table, the reduced\nmatrix is given by,\n Finally, column 2, source 3 is left. Allocate to\ndestination 2 and 3 satisfies the supply of 300.\n16\nCont……"
+    },
+    {
+      "page": 17,
+      "text": " The Initial Basic Feasible Solution using the Least-\nCost method is thus shown below,\n The transportation cost =\n(200*11)+(50*13)+(175*18)+(125*14)+(125*13)+\n(250*10)\n= Rs.12,200 /-\n17\nCont……"
+    },
+    {
+      "page": 18,
+      "text": "(i) Calculate penalties for the each row and column by\ntaking the difference between the smallest cost and\nnext highest cost available in that row/column. If\nthere are two smallest costs, then the penalty is zero.\n(ii) Select the row/column, which has the largest penalty\nand make allocation in the cell having the least cost\nin the selected row/column. If two or more equal\npenalties exist, select one where a row/column\ncontains minimum unit cost. If there is again a tie,\nselect one where maximum allocation can be made.\n(iii) Delete the row/column, which has satisfied the supply\nand demand.\n(iv) Repeat steps (i) and (ii) until the entire supply and\ndemands are satisfied.\n(v) Obtain the initial basic feasible solution.\n18\nV OGEL ’ S A PPROXIMATION M ETHOD ( S TEPS )"
+    },
+    {
+      "page": 19,
+      "text": " Example: Obtain an Initial Basic Feasible Solution to\nthe following transportation problem using the Vogel’s\nApproximation method.\n19\nCont……"
+    },
+    {
+      "page": 20,
+      "text": "Solution:\n Since ∑a\ni\n= ∑b\nj\n= 950 the given problem is a balanced\none. There exists a feasible solution to the\ntransportation problem which can be solved by Vogel’s\nApproximation method.\n The transportation table of the given problem contains\n12 cells.\n Find the penalties for each row and column. Choose the\nrow/column, which has the maximum value for\nallocation.\n20\nCont……"
+    },
+    {
+      "page": 21,
+      "text": " In the above case we have two penalties, select the\nleast cost which is in row 1 and hence select the (1, 1)\nfor allocation. The supply and demand are 200 and\n250 respectively and hence allocate 200 in the cell as\nshown above.\n Now delete the column one which is exhausted and\nagain calculate the penalties for the remaining row\nand column.\n The new reduced table is given below:\n21\nCont……"
+    },
+    {
+      "page": 22,
+      "text": " Since the supply is only 50 then delete row 1 and the\nnew reduced matrix is\n In this table, the maximum penalty is 6 and demand is\n175 allocate in the (2, 2) the reduced matrix is given\nbelow,\n22\nCont……"
+    },
+    {
+      "page": 23,
+      "text": " Finally, after deleting row 2 source 3 is left allocate to\ndestination 3 and 4 it satisfies the supply of 400.\n The Initial Basic Feasible Solution using the Vogel’s\nApproximation method is shown below,\n The transportation cost =\n(200*11)+(50*13)+(175*18)+(125*10)+(275*13)+ (125*10)\n= Rs.12, 075/-\n23\nCont……"
+    },
+    {
+      "page": 24,
+      "text": "Thank You\n24"
+    }
+  ]
+}

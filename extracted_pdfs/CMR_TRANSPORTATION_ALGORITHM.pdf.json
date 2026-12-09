@@ -1,0 +1,55 @@
+{
+  "file": "CMR_TRANSPORTATION_ALGORITHM.pdf",
+  "numPages": 12,
+  "totalChars": 4169,
+  "pages": [
+    {
+      "page": 1,
+      "text": "TRANSPORTATION ALGORITHM\n(MODI METHOD)\n1\nC.Mohanraja, M Sc., MSc(M).,M Tech., MBA., MPhil.,\nAssistant Professor in Computer Science,\nSt. Joseph’s College (Autonomous),\nTiruchirappallai-620 002."
+    },
+    {
+      "page": 2,
+      "text": "STEPS OF MODI METHOD\n(TRANSPORTATION\nALGORITHM)\n2"
+    },
+    {
+      "page": 3,
+      "text": " The steps to evaluate unoccupied cells are as follows :\nStep 1:\n For an initial basic feasible solution with m + n -1\noccupied cells, calculate u\ni\nand v\nj\nfor rows and columns.\nThe initial solution can be obtained by any of the three\nmethods\n North-West Corner Method.\n Least Cost Method, and\n Vogel’s Approximation (or Penalty) Method.\n To start with, any one of u\nj\n’s or v\nj\n’s is assigned the\nvalue zero. It is better to assign zero for a particular u\ni\nor v\nj\nwhere there are maximum number of allocation\nin a row or column respectively, as it will reduce\narithmetic work considerably.\n3\nSTEPS OF MODI METHOD\n(TRANSPORTATION ALGORITHM)"
+    },
+    {
+      "page": 4,
+      "text": "Then complete the calculation of u\ni\n’s and v\nj\n’s for other rows\nand columns by using the relation\nc\nij\n= u\ni\n+ v\nj\nfor all occupied cells (i, j).\nStep 2 For unoccupied cells, calculate opportunity cost (the\ndifference that indicates the per unit cost reduction that\ncan be achieved by an allocation in the unoccupied cell) by\nusing the relationship d\nij\n= c\nij\n- (u\ni\n+ v\nj\n) for all i and j.\nStep 3 Examine sign of each d\nij\ni) If d\nij\n> 0, then current basic feasible solution is optimal.\nii) If d\nij\n= 0, then current basic feasible solution will\nremain unaffected but an alternative solution exists.\niii) If one or more dij < 0, then an improved solution can be\nobtained by entering unoccupied cell (i, j) in the basis.\n4\nCont……"
+    },
+    {
+      "page": 5,
+      "text": " An occupied cell having the largest negative value of d\nij\nis chosen for entering into the solution mix (new\ntransportation schedule).\n Step 4: Construct a closed-path (or loop) for the\nunoccupied cell with largest negative opportunity cost.\nStart the closed path with the selected unoccupied cell\nand mark a plus sign (+) in this cell, trace a path along\nthe rows (or column) to an occupied cell, mark the\ncorner with minus sign (-) and continue down the\ncolumn (or row) to an occupied cell and mark the corner\nwith plus (+) sign and minus sign (-) alternatively.\nClose the path back to the selected unoccupied cell.\n5\nCont……"
+    },
+    {
+      "page": 6,
+      "text": " Step 5 Select the smallest quantity amongst the cell\nmarked with minus sign on the corners of closed loop.\nAllocate this value to the selected unoccupied cell and\nadd it to other occupied cells marked with plus sign\nand subtract it from the occupied cells marked with\nminus sign.\n Step 6 Obtain a new improved solution by allocating\nunits to the unoccupied cell according to Step 5 and\ncalculate the new total transportation cost.\n Step 7 Test the revised solution further for\noptimality. The procedure terminates when all d\nij\n≥0 ,\nfor unoccupied cells.\n6\nCont……"
+    },
+    {
+      "page": 7,
+      "text": "7\nSolve the following Transportation Problem"
+    },
+    {
+      "page": 8,
+      "text": " Solution : Since the total destination requirement of\n25 units exceeds the total resource capacity of 22 by 3\nunits, the problem is unbalanced.\n The excess requirement is handled by adding a\ndummy source, Sexcess with a capacity equal to 3\nunits. We use zero unit transportation cost to the\ndummy source. The modified transportation table is\nshown in Table\n8\nCont……"
+    },
+    {
+      "page": 9,
+      "text": " The initial solution is obtained by using Vogel’s\napproximation method as shown in above Table.\n Since the solution includes 7 occupied cells,\ntherefore, the initial solution is degenerate.\n In order to remove degeneracy we assign △ to\nunoccupied cell (S\n2\n,D\n5\n) which has minimum cost\namong unoccupied cells as shown in the following\ntable\n9\nCont……"
+    },
+    {
+      "page": 10,
+      "text": " Determine u\ni\nand v\nj\nfor occupied cells as shown in\nabove table. Since opportunity cost in the cell\n(Sexcess, D3) is largest negative, it must enter the\nbasis and the cell (S\n2\n, D\n5\n) must leave the basis. The\nnew solution is shown in following table.\n10\nCont……"
+    },
+    {
+      "page": 11,
+      "text": " Repeat the procedure of testing optimality of the\nsolutions given in the previous table. The optimal\nsolution is shown in the following table\n The minimum total transportation cost associated\nwith this solution is\n Total cost = (3 × 8 + 4 × 4 + 6 × 1 + 4 × 4 + 6 × 2 + 6 ×\n3) × 10 = Rs. 920/-\n11\nCont……"
+    },
+    {
+      "page": 12,
+      "text": "Thank You\n12"
+    }
+  ]
+}

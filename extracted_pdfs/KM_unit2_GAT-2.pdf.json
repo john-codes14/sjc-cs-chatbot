@@ -1,0 +1,291 @@
+{
+  "file": "KM_unit2_GAT-2.pdf",
+  "numPages": 71,
+  "totalChars": 17703,
+  "pages": [
+    {
+      "page": 1,
+      "text": "TREE\n( UNIT – II)\nTREE\nK. Maheswaran MCA, M.Phil., M.Sc (Maths), SET, Ph. D\nAssistant Professor in Computer Science\nSchool of Computing Sciences\nSt. Joseph’s College(Autonomous)\nTiruchirappalli- 620 002"
+    },
+    {
+      "page": 2,
+      "text": "TREE\nDefinition : (5-diferent but equivalent definition of Tree.)\n1. Tree is a connected graph without any circuits.\ni.e. G is connected and circuit less.\n2. G is connected and has (n-1) edges.\n3. G is circuit less and has (n-1) edges.\n4. There is exactly one path between every pair of vertices.\n5. G is minimally connected graph.\n2\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 3,
+      "text": "3 Compiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 4,
+      "text": "Theorem 1:\nThere is one and only 1 path between every pair of vertices in a tree T.\nProof:\nGiven T is a Tree.\ni.e. „T‟ is connected and circuit less.\nSince T is a connected graph . There must exist at least 1-path between\nevery pair of vertices in “T”.\nSuppose there are two distinct path between two pair of vertices a and\nb.\nThen the union of these two paths will create a circuit.\nwhich is  (Contradiction) to circuit less.\nTherefore more 1-path between two vertices is not possible.\nThere is one and only one path between every pair of vertices in „T‟.\n4\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 5,
+      "text": "Theorem 2:\nIf in a Graph G. There is one and only one path between\nevery pair of vertices. Then G is a Tree.\nProof:\nTo prove: G is a Tree\ni.e. G is a connected and circuit less.\ni) Existence of a path between every pair of vertices assures that\nG is connected.\nii) A circuit in a Graph, implies that there is at least one pair of\nvertices a and b. Such that there are two distinct paths between\na and b.\nSince G has one and only path between every pair of vertices.\nTherefore G is circuit less.\nG is Tree.\n5\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 6,
+      "text": "Theorem 3:\nA Tree with „n‟ – vertices has (n-1) edges.\nProof:\nThis theorem is proved by induction on the number of vertices.\nIt‟s easy to prove that this result is true for n=1, n=2, n=3.\nAssume that the theorem is true for all trees,\nfewer than n-vertices, Now we have to prove this theorem for a tree with n-\nvertices.\nLet us consider a tree T with n-vertices.\nIn „T‟ , e\nk\nbe an edge with between vertices v\ni\nand v\nj\nSince there is only one path between every pair of vertices, there is\nno other path between vertices v\ni\nand v\nj\nexcept e\nk\n.\n6\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 7,
+      "text": "Now , we remove e\nk\nin „T‟, then removal e\nk\nwill disconnect „T‟\ninto T 1 and T 2 , at shown in the figure.\nLet n 1 be the number of vertices inT 1 .\nLet n 2 be the number of vertices inT 2 .\nwhere n 1 <n, n 2 <n\nTherefore n = n 1 +n 2 .\nHere T 1 and T 2 are Trees.\nNow by Induction hypothesis,\nNumber of edges in T 1 = n 1 -1 .\nNumber of edges in T 2 = n 2 -1 .\nTherefore Number of edges in T-e k is = n 1 -1 + n 2 -1.\nTherefore number of edges in „T‟=(n 1 -1)+(n 2 -1)+1\n= (n 1 +n 2 )-1\nTherefore number of edges in „T‟=(n-1) edges.\nHence it is proved.\n7\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 8,
+      "text": "Theorem 4:\nA Graph G with n-vertices, (n-1) edges and no circuits is connected.\nProof:\nSuppose G has n-vertices (n-1) edges no circuits is disconnected.\nIn this case, G with consists of 2 or more circuit less component.\nWithout loss of generality,\nLet G consist of g\n1\nand g\n2\n(has two components)\nadd an edge „e‟ between v\n1\nin g\n1\nand v\n2\nin g\n2\n.\nsince there is no path between v\n1\nand v\n2\nin G,\nadding „e‟ did not create a circuit.\nThus G U E is circuit less, connected graph with n-vertices n-edges.\nWhich is not possible because of the theorem, “A Tree with n-vertices has (n-1) edges”.\nTherefore =><=. Therefore G is connected .\n8\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 9,
+      "text": "Theorem 5:\nAny connected graph with n-vertices, (n-1) edges is Tree.\nProof:\nGiven: i) G is connected\nii) n- vertices and n-1 edges.\nTo Prove: G is a Tree i.e. G is a connected and circuit less.\nSuppose G has a circuit, For two vertices a and b, in which\nthere are 2 different paths between them & since G is connected,\nso no. of edges is greater than(>) n-1.\n n-1 edges.\nG has no circuit.\nG is connected and circuit less. (i.e) G is a Tree.\n9\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 10,
+      "text": "Definition:(Minimally Connected )\nA connected G is said to be minimally connected if\nremoval of any of edge from it disconnects the graph.\n----------------------------------------------------------------------\nTheorem 6:\nA graph is a tree iff it is minimally connected\nProof:\nPart – I : G is a Tree i.e. G is a connected and circuit less.\nClaim: G is minimally connected.\nSuppose G is not minimally connected, there must be an\nedge e\ni\nin G such that G-e\ni\nis connected.\ni.e\ne\ni\nis in some circuit.\n=> <= to G is circuit less.\nG is minimally connected\n10 Compiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 11,
+      "text": "Part – II:\nGiven G is minimally connected, which means that\nG is connected .\nClaim: G is circuitless\nSuppose G has circuit, then we could remove one of the\nedges in the circuit and still leave the graph connected.\n=> <= to G is minimally connected.\nG is Circuit less.\nG is a Tree\nHence the theorem.\n11\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 12,
+      "text": "Theorem 7:\nIn any Tree (with 2 or more vertices) There are at least 2-pendant\nvertices.\nProof:\nWKT, A Tree with n-vertices has (n-1) edges.\n∑ d(v) = 2e\n= 2(n-1)\n= 2n-2.\nHere 2n-2 degree to be divided among n-vertices.\nSince no-vertex have a zero degree, we must have at least two\nvertices of degree1 in a Tree.\n12\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 13,
+      "text": "Problem:\nThe given sequences integers 4, 1, 13, 7, 0, 2, 8, 11, 3 .\nFind the largest monotonic increasing sun sequence in it.\nSolution:\n13\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 14,
+      "text": "The given sequence contain 4-longest increasing subsequences in it.\n(4, 7, 8, 11) (1 ,7, 8, 11) (1, 2, 8, 11) (0, 2, 8, 11)\n14\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 15,
+      "text": "In a connected graph G the distance d ( v\ni\n,v\nj\n) between 2-vertices,\nv\ni\nand v\nj\nis the length of the Shortest path between them. ( Number of\nedges in the shortest path.)\nNote: In an tree there is only 1-path.\n15\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 16,
+      "text": "A function of 2-variable that satisfies following 3 condition is\nmetric.\ni) f(x,y) ≥ 0 and f(x,y) = 0 iff x == y.\nii) f(x,y) = f(y,x)\niii) f(x,y) ≤ f(x,z)+f(z,y)\nNote:\nRAT => Partial order relation.\nRST => Equivalence relation.\n16\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 17,
+      "text": "Theorem 6:\nThe distance between vertices of a connected graph is metric.\nProof:\n d(v\ni\n,v\nj\n) ≥ 0 and\nd(v\ni\n,v\nj\n) = 0 and => v\ni\n= v\nj\n.\n d(v\ni\n,v\nj\n) = d(v\nj\n,v\ni\n)\n d(v\ni\n,v\nj\n) = d(v i ,v k ) + d(v\nk\n,v\nj\n)\n3-Results are obvious .\n17\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 18,
+      "text": "Eccentricity of a vertex is a maximum distance d(v\ni\n,v\nj\n)\nE(v) = max d(v\ni\n,v\nj\n)\nAn Eccentricity of a vertex „v‟ of G is the distance between the\nvertex b to the vertex farthest.\n------------------------------------------------------------------------\nA vertex with minimum Eccentricity in G is called center.\nMini. Eccentricity = 1 Therefore Center is ‘b’.\n18\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 19,
+      "text": "Theorem 7:\nEvery Tree has either 1 or 2 centers.\nProof:\nThe maximum distance from a given vertex v\ni\nto any other vertex\noccurs only when v\ni\nis a pendant vertex. With this observation,\nLet us start with a tree T having more than two vertices.\n„T‟-Tree must have 2 or more pendant vertices. Delete all\npendant vertices from T.\n19\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 20,
+      "text": "The resulting graph T‟ is still Tree.\nEccentricity of all vertices in T‟ are reduced by 1.\nSo, all centers of T, will still remain centers in T‟.\nNow from T‟, we can again remove all pendant vertices. We can\nget a new Tree T”.\nContinue the process like this until get single vertex or edge.\nIf they get single vertex they graph has one center\nIf single edge they graph has 2 centers.\nHence it is proved.\n20 Compiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 21,
+      "text": "The eccentricity of a center is called “ Radius of a Tree ”.\nDiameter of a Tree is longest path of the tree.\nNote:\n Radius is not necessarily to Half of its diameter.\n----------------------------------------------------------------------\n21\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 22,
+      "text": "A tree in which one vertex is distinct from all the others is\ncalled the “Rooted Trees”.\nA Special class of rooted trees called “Rooted Binary Trees”.\nNote:\n• Generally the term tree means a trees without root.\n• The root is generally marked differently. We will show the root\nenclosed in a small Triangle. All rooted trees with 4-vertices are\nshown in the figure.\n22\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 23,
+      "text": "A Binary Tree is defined as a tree in which there is exactly one\nvertex of degree 2 each of the remaining vertices degree 1 or 3.\nNote:\n Every Binary tree is a rooted tree.\n--------- -----------------------------------------------------------------------\nProblem:\n23\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 24,
+      "text": "24\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 25,
+      "text": "25\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 26,
+      "text": "26\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 27,
+      "text": "The number of vertices in a Binary Tree is odd.\nIn a Binary Tree, Root has even degree and Remaining (n-1) edges are\nodd degree.\nWKT, the number of vertices of odd degree is always even.\nTherefore (n-1) is even  (n-1) + 1\n= n is odd.\n27\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 28,
+      "text": "The number of pendant vertices in a tree of n-vertices has\nLet p be the number of pendent vertices in „T‟.\nLet n – be the vertices.\nWKT, number of vertex of degree two is 1.\nTherefore number of vertices of degree 3 is (n-p-1)\nWKT, ∑ d(v) = 2e\n1.2 + P.1 + 3(n-P-1) = 2(n-1).\n2 + P + 3n – 3P – 3 = 2n – 2\n3n – 2p – 1 = 2n – 2\n3n – 2n – 1 + 2= 2p\nn+1 = 2P.\np =\n28\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 29,
+      "text": "Defn: ( LEVEL)\n In a binary Tree vertex v\ni\nsaid to be at level L\ni\n. If v\ni\nis at distance\nof L\ni\nfrom the root. Thus Root is Level at 0.\n29\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 30,
+      "text": "NOTE:\n The Minimum no. of vertices possible in K level binary tree is (2K+1).\n The Maximum number of vertices possible in\nK-Level Binary Tree is 2\n0\n+2\n1\n+2\n2\n+……. +2\nk\n30\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 31,
+      "text": "The Height of the Binary tree\nThe Maximum level of any binary is the “Height of the Binary tree.”\n31\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 32,
+      "text": "1. Find out the Maximum height of the binary tree with „ n’ nodes .\nIf n = 3 then h = 1\nIf n = 5 then h = 2\n32\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 33,
+      "text": " If n = 7 then h = 3\n33\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 34,
+      "text": "2. Find out the Minimum and Maximum height of the binary tree with\n„ 11’ nodes .\n34\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 35,
+      "text": "Weighted path length\n Given w\n1\n, w\n2\n, ……….w\nn\nthe problem is to construct a\nbinary tree with m-pendent vertex and minimizes ∑w\ni\nl\ni\n(weighted path length).\n where l\ni\nis the level of the pendent vertex v\ni\nand the sum is taken\nover all pendent vertices.\n35\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 36,
+      "text": "Problem:\n Let us assume 4- actors namely MGR, SHIVAJI, AJITH,\nVIJAY.\n The Probabilities of an actor being MGR, SHIVAJI,\nAJITH, VIJAY is given by 0.5, 0.3, 0.15,0.05\n If the time taken for each test is same, Identify what sequence\nof tests will minimize the expected time to identify the actor.\nSolution:\nNow we construct the binary tree with 4-pendant vertices\nv\n1\n,v\n2\n,v\n3\n,v\n4\nand corresponding weights w\n1\n= 0.5, w\n2\n= 0.3,\nw\n3\n= 0.15, w\n4\n= 0.05 such that ∑w\ni\nl\ni\nminimized\n36\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 37,
+      "text": "fig.1\n37\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 38,
+      "text": "Fig.2\n38\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 39,
+      "text": "∑ w\ni\nl\ni\n= 0.5*1+0.3*2 +0.05*3 +0.15*3\n=1.7.\n∑w\ni\nl\ni\n= 0.05*2 +0.5*2 +0.15*2 +0.3*2\n= 2\nThe solution is given in the s.t. fig.1, for which the expected time\nis 1.7t where t-is the time taken for each test.\nContrast this with fig 2\nnd\n, for which the expected time is 2t.\n39\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 40,
+      "text": " LABELED GRAPH:\nProblem:\nDraw and find the different number of Trees that one can construct\nwith 4-different vertices (labeled vertices).\nSolution:\nNOTE:\n40\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 41,
+      "text": "Problem:\nDraw and find the different number of Trees that one can construct\nwith 4-different vertices (labeled vertices).\nSolution:\n41\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 42,
+      "text": "42\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 43,
+      "text": "UNLABELED GRAPH\n43\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 44,
+      "text": "SPANNING TREES\nDefn:\nA tree T is said to be a spanning tree of a connected\ngraph G if (i) T is a sub graph of G and\n(ii) contains all vertices of G.\n44\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 45,
+      "text": "Theorem:\nEvery connected graph has atleast one spanning tree.\nProof:\nIf G has no circuit, it is its own spanning tree.\nIf G has a circuit, delete an edge from the circuit. This\nwill still leave the graph connected. If there are more circuits,\nrepeat the operation till an edge from the last circuit is deleted-\nleaving a connected, circuit-free graph that contains all the\nvertices of G.\n45\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 46,
+      "text": "Definition:\nBranch\nAn edge in a spanning tree T is called Branch of T\nChord\nAn edge in G which is not in a spanning tree T is called\nChord of T\nChord set (Co tree)\nIf T is a spanning Tree, then complement of T is T‟. T‟ is called\nchord is set or co-tree.\nNote:\nIn a connected graph of n vertices and e edges, w.r.t any of its\nspanning tree.\nNo of branches = n-1\nNo of chords = e-(n-1) = e-n+1.\n(i.e) To eliminate all circuits,\nthe number of edges to be deleted is = e-n+1.\n46\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 47,
+      "text": "Definitions:\nRank(r):\nLet n be the no of vertices , e be the no of edges k be the no\nof components then\nthe rank of G r = n-1 and\nthe null links of connected G μ = e - n+1.\n(cyclomatic, Betli no.)\nTherefore rank of G = no of branches in any spanning tree of G.\nNullity of G = no of chords in G.\nRank + Nullity = no of edges in G.\n47\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 48,
+      "text": "Fundamental Circuits\nDefinition:\nA circuit formed by adding a chord to a spanning tree, is\ncalled a fundamental circuit.\nA circuit is a fundamental circuit only w.r.t a given spanning tree.\n48\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 49,
+      "text": "Finding all spanning trees of a graph:\nDefinition: (Cyclic Interchange or Elementary tree transformation.)\nThe generation of one spanning trees from another, through\naddition of a chord and deletion of an appropriate branch is called\ncyclic interchange.\nHow do get all spanning trees of a graph?\n49\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 50,
+      "text": "Start with a given spanning tree, and by applying cyclic interchange we will\nget new spanning tree .\n50\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 51,
+      "text": "Definition:\nThe distance between two spanning trees T i & T j of a graph G\nis defined as the number of edges of G present in one tree but not in\nthe other. This is written as d(T i , T j ) (i.e) d(T 2 , T 3 ) = 3.\nd(T i , T j ) = ½ N (T i ⊕ T j )\nwhere N(g) means Number of edges in g.\nCentral Tree :\nFor a spanning tree To of a graph G, let max d(T o ,T i ) denote the\nmaximal distance between To and other spanning tree of G. Then To is\ncalled a central tree of G if max. d (T o ,T i ) ≤ max d(T,T j ) T of G.\n51\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 52,
+      "text": "Spanning a trees in a weighted Graph:\nDefinition: (1)\nWeight of the spanning tree is defined as the sum of the weight\nof all the branches in T.\nDefinition: (2)\nShortest spanning tree or minimal spanning tree.\nA spanning tree with smallest weight in a weighted\nGraph is called a shortest spanning tree.\n52\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 53,
+      "text": "Theorem:\nA spanning tree T (of a given weighted connected\ngraph G) is a shortest spanning tree of G iff there exists no other\nspanning tree of G at a distance of one from T whose weight is\nsmaller than that of T.\nProof:\nA spanning tree T is shortest of G\n(obvious) There exists no other spanning tree of G at a distance of\none from T, whose wt is smaller than that of T.\nbConverse:\nLet T 1 be a spanning tree in G satisfying that there is\na no spanning tree at a distance of one from T 1 which is shorter than\nT 1 . The proof will be completed by showing that if T 2 is a shortest\nspanning tree (different from T 1 ) in G, the weight of T 1 will also be\nequal that of T 2 .\nLet T 2 be a shortest spanning tree in G clearly T 2 must also\nsatisfy the hypothesis of the theorem.\n53\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 54,
+      "text": "Consider an edge e in T 2 which is not in\nT 1 adding e to T1 forms a fundamental\ncircuit which branches in T 1 .\n54 Compiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 55,
+      "text": "55\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 56,
+      "text": "INCIDENCE MATRIX\nLet G be a graph with n – vertices, e – edges and no\nself loops, then the incidence matrix ( m X n ) , whose\nelement is given by\nA(G)= [a\nij\n]\nwhere a\nij\n= 1 if V\ni\nis incident with e\nj\n0 otherwise\n56\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 57,
+      "text": "57\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 58,
+      "text": "58\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 59,
+      "text": "59\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 60,
+      "text": "Properties(observations) of Incidence Matrix\n60\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 61,
+      "text": "ADJACENCY MATRIX\nA Graph „G‟ with n – vertices and no parallel edges\nthen the Adjacency matrix ( n X n ) is a Symmetric Binary\nMatrix, whose element is given by,\nX(G) = [x\nij\n]\nDefined over the ring of integer such that\nx\nij\n= 1 if there is an edge between i\nth\nand j\nth\nvertices\n= 0 otherwise\n61\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 62,
+      "text": "62\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 63,
+      "text": "63\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 64,
+      "text": "Properties(observations) of Adjacency Matrix\n64\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 65,
+      "text": "65\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 66,
+      "text": "CIRCUIT MATRIX :\nLet the number of different circuits in a graph G be q\nand the number of edges be „e‟. Then a circuit matrix (C(G))\nis given by B (G) = [b\nij\n] of a graph is a q x e matrix\ndefined as follows\nb\nij\n= 1 if i\nth\ncircuit includes j\nth\nedge\n66\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 67,
+      "text": "67\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 68,
+      "text": "68\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 69,
+      "text": "FUNDAMENTAL CIRCUIT(FC):\nThe total number of fundamental circuit is e-n+1. A\nsub-matrix in which all rows corresponds to an set of FC is\ncalled fundamental circuit matrix ( C\nf\n).\nArrange the columns in C\nf\nsuch that all the e-n+1 chords\ncorresponds to the first e-n+1 columns.\nA matrix C\nf\nis arranged as,\nC\nf\n= [ Iμ |Bt ]\nWhere Iμ is an identity matrix of order μ=e-n+1 and Bt is\nthe remaining by (n-1) sub matrix corresponds to the\nbranches of the spanning tree\n69\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 70,
+      "text": "70\nCompiled by Prof. K. Maheswaran"
+    },
+    {
+      "page": 71,
+      "text": "71\nCompiled by Prof. K. Maheswaran"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "file": "KM_GAT_unit3.pdf",
+  "numPages": 50,
+  "totalChars": 15299,
+  "pages": [
+    {
+      "page": 2,
+      "text": "• Directed graphs\n In-degree\n Out – degree\n Isolated , pendant digraphs\n Isomorphic\n• Types of di-graphs\n• Tree with directed edges"
+    },
+    {
+      "page": 3,
+      "text": "What is a directed graph?\nA directed graph ( or a digraph ) G consist of a\nset of vertices V = {v\n1\n, v\n2\n, …….}, a set of edges\nE = {e\n1\n, e\n2\n, …….}, and a mapping ψ that maps every\nedge onto some ordered pair of vertices ( v\ni\n,v\nj\n).\nAs in the case of undirected graphs, a vertex is\nrepresented by a point and an edge by a line\nsegment between v\ni\nto v\nj\n. For example, the\nfollowing shows the digraph which is an oriented\ngraph."
+    },
+    {
+      "page": 4,
+      "text": "Directed graph with five vertices"
+    },
+    {
+      "page": 5,
+      "text": "In a digraph an edge is not only incident on a vertex, but is also\nincident out of a vertex and incident into a vertex.\nThe vertex v\ni\n, which edge is incident out of, is called the initial\nvertex of e\nk\n. The vertex v\nj\n, which e\nk\nis incident into, is called the terminal\nvertex of e\nk\n.\nIn the above example v\n5\nis the initial vertex and v4 is the terminal\nvertex of e7 . An edge for which the initial and terminal vertices are the\nsame forms a self-loop, such as e5.\nThe number of edges incident out of a vertex vi, is called the out-\ndegree (or out-valence or outward demidegree) of vi, and is written as\nd\n+\n( vi). The number of edges incident into vi is called the in-degree (or a\nin-valence or inward demidegree) of vi and is written as d\n-\n( vi)."
+    },
+    {
+      "page": 6,
+      "text": "d\n+\n( v1)=3, d\n-\n( v1)=1,\nd\n+\n( v2)=1, d\n-\n( v2)=2,\nd\n+\n( v5)=4, d\n-\n( v5)=0,\nd\n+\n( v4)=1, d\n-\n( v\n4\n)=3\nd\n+\n( v\n3\n)=1, d\n-\n( v3)=4"
+    },
+    {
+      "page": 7,
+      "text": "In any Digraph G the all in-degrees is equal to the sum of all\nout-degrees.\nAn isolated vertex is a vertex in which the in-degree and the\nout-degree are both equal to zero. A vertex v in a digraph is called a\npendent if it is of degree one, that is if\nd\n+\n( v)+ d\n-\n( v)=1\nTwo directed edges are said to be parallel if they are mapped\nonto the same ordered pair of vertices. That is, in addition to being\nparallel in the sense of undirected edges, parallel directed must also\nagree in the direction of their arrows.\nIn the above example, edges e8, e9 and e10 are parallel whereas\nedges e2 and e3 are not."
+    },
+    {
+      "page": 8,
+      "text": "ISOMORPHIC DIGRAPHS:\nIsomorphic digraphs were defined such that they have\nidentical behavior in terms of graph properties. In other words,\nif their labels are removed, two isomorphic graphs are\nindistinguishable.\nFor two digraphs to be isomorphic not only must their\ncorresponding undirected graphs be isomorphic, but the\ndirections of the corresponding edges must also agree."
+    },
+    {
+      "page": 10,
+      "text": "TYPES OF DIGRAPHS:\nSIMPLE DIGRAPHS:\nA digraph that has no self-loop or parallel edges is called a simple digraph.\nASYMMETRIC DIGRAPHS:\nDigraphs that have at most one directed edge between a pair of vertices,\nbut are allowed to have self-loops are called asymmetric or anti-symmetric.\nSYMMETRIC DIGRAPHS:\nDigraphs in which for every edge (a, b) there is also an edge (b, a). A\ndigraph that is both simple and symmetric is called a simple symmetric digraph. Similarly,\na digraph that is both simple and asymmetric is simple asymmetric. The reason for the\nterms symmetric will be apparent in the context of binary relations."
+    },
+    {
+      "page": 11,
+      "text": "COMPLETE DIGRAPH:\nA complete undirected graph was defined as a simple graph in\nwhich every vertex is joined to every other vertex exactly by one edge. For digraphs\nwe have two types of complete graphs\nA complete symmetric digraph is a simple digraph in which there is exactly\none edge directed from every other vertex, and a complete asymmetric digraph is an\nasymmetric digraph in which there is exactly one edge between every pair of\nvertices.\nA complete asymmetric digraph of n vertices contains n(n-1)/2 edges, but a\ncomplete symmetric digraph of n vertices contains n(n-1) edges. A complete\nasymmetric digraph is also called as a tournament or a complete tournament.\nA digraph is said to be balanced if for every vertex Vi the in-degree equals\nthe out-degree; that is d\n+\n( v)+ d\n-\n( v)=1. (A balanced digraph is also referred to as a\npseudo-symmetric digraph or an isograph). A balanced digraph is said to be regular\nif every vertex has the same in-degree and out-degree as every other vertex."
+    },
+    {
+      "page": 13,
+      "text": "TREES WITH DIRECTED EDGES:\nA tree is a connected digraph that has no circuit, neither a directed circuit nor\na semi circuit. A tree of n vertices contains n-1 directed edges and has properties\nsimilar to those with undirected edges.\nTrees with directed edges are of great importance in many applications such\nas electrical network analysis, game theory, theory of languages, computer\nprogramming, and counting problems, to name a few.\nARBORESENCE:\nA digraph G is said to be an arborescence if\ni) G contains no circuit neither directed nor semi circuit.\nii) In G there is precisely one vertex v of zero in-degree.\nThis vertex v is called the root of arborescence. It is shown in the following:"
+    },
+    {
+      "page": 14,
+      "text": "THEOREM:\nAn arborescence is a tree in which every vertex other than the\nroot has an in - degree of exactly one ."
+    },
+    {
+      "page": 15,
+      "text": "Euler digraph\n• In a digraph G a closed directed walk (i.e., a directed walk that\nstarts and ends at the same vertex) which traverses every\nedge of G exactly once is called a directed Euler line.\n• A digraph containing a directed Euler line is called an Euler\ndigraph. The graph in Fig. is an Euler digraph, in which the\nwalk a b c d e f is an Euler line."
+    },
+    {
+      "page": 17,
+      "text": "ADJACENCY MATRIX\nThe most popular form in which a graph or digraph is fed to a computer is its\nadjacency matrix. Assign a distinct number to each of the n vertices of the given\ngraph G, the n by n binary matrix X(G) is used for representing G during input,\nstorage, and output. Since each of the n\n2\nentries is either a 0 or a 1, the adjacency\nmatrix requires n\n2\nbits of computer memory.\nBits can be packed into words. Let w be the word length and n be the number\nof vertices in the graph. Then each row of the adjacency matrix may be written as a\nsequence of n bits in [n/w ]machine words. ( [x] denotes the smallest integer not less\nthan x). The number of words required to store the adjacency matrix is, therefore n\n[n/w]\n."
+    },
+    {
+      "page": 18,
+      "text": "• The adjacency matrix of an undirected graph is\nsymmetric, and therefore storing only the upper\ntriangle is sufficient. This requires only n(n-1)/2 bits\nof storage. This saving in storage, however, often\ncosts in increased complexity and computation time"
+    },
+    {
+      "page": 19,
+      "text": "INCIDENCE MATRI X\nAn incidence matrix is also used for storing and manipulation of a\ngraph. An incidence matrix requires n.e bits of storage, which might be\nmore than the n\n2\nbits needed for an adjacency matrix, because the number of\nedges e is usually greater than the number of vertices n.\nOn rare occasions it may be advantageous to use the incidence matrix\nrather than the adjacency matrix, in spite of the increased requirements in\nstorage . Incidence matrices are particularly favored for electrical networks\nand switching networks ."
+    },
+    {
+      "page": 20,
+      "text": "EDGE LISTING:\nAnother representation often used is to list all edges of the\ngraph as vertex pairs, having numbered the n vertices in some arbitrary\norder. For example, the digraph in the following would appear as a set\nof the following ordered pair:\n1,2),(2,1),(2,4),(3,2),(3,3),(3,4),(4,1),(4,1),(5,2). Had this graph been\nundirected, we would simply ignore the ordering in each vertex pair.\nClearly, parallel edges and self loops can be included in this\nrepresentation of a graph or digraph.\nThe number of bits required to label( 1 through n) vertex is b, where"
+    },
+    {
+      "page": 21,
+      "text": "EDGE LISTING\nEdge listing is a very convenient form for inputting a graph into the computer, but\nthe storage, retrieval, and manipulation of the graph within the computer become\nquite difficult."
+    },
+    {
+      "page": 22,
+      "text": "TWO LINEAR ARRAYS:\nA slight variation of edge listing is to represent the graph by two linear\narrays, say F=( f\n1\n,f\n2\n,…….,f\ne\n) and H=( h\n1\n,h\n2\n,……..,h\ne\n). Each entry in these arrays\nis a vertex label. The i\nth\nedge ei is from vertex fi to vertex hi if G is a\ndigraph.(If G is undirected, just consider e\ni\nas between fi, and hi.) For example,\nthe digraph in the following would represented by the two arrays\nF = (5,2,1,3,2,4,4,3,3)\nH = (2,1,2,2,4,1,1,4,3).\nThe storage requirements are the\nsame as in Edge Listing."
+    },
+    {
+      "page": 23,
+      "text": "SUCCESSOR LISTING:\nAnother efficient method used frequently for graphs in which the\nratio e/n is not large is by means of linear arrays. After assigning the\nvertices, in any order, the numbers 1,2,……..,n, we represent each vertex k\nby a linear array, whose first element is k and whose remaining elements\nare the vertices that are immediate successors of k, that is, the vertices\nwhich have a directed path of length one from k.(In an undirected graph\nthese are simply vertices adjacent to k.) The five-vertex is given in the\nabove the representations are as follows:\n1 : 2\n2 : 1,4\n3 : 2,3, 4\n4 : 1,1\n5 : 2"
+    },
+    {
+      "page": 24,
+      "text": "For an undirected graph the neighbors (rather than the successors) of every\nvertex are listed. Therefore, each edge appears twice an obvious redundancy.\nTo compare its storage efficiency with that of the adjacency matrix, let d\nav\nbe the average degree of the vertices in the graph . Assuming that one computer\nword is needed for the label of each vertex, the total storage requirement for an n\nvertex graph is n( 1 + d\nav\n) words . Thus the successor listing is more efficient\nthan the adjacency matrix if\nd\nav\nWhere w being the word length .\nThe successor or neighbor listing form is extremely convenient for path-\nfinding algorithms."
+    },
+    {
+      "page": 26,
+      "text": "ALGORITHM FOR\nCONNECTEDNESS AND COMPNENT\n• SPANNING TREE\n• SHORTEST PATH"
+    },
+    {
+      "page": 27,
+      "text": "• KRUSKAL ALGORITHM\n• PRIMS ALGORITHM\ni) Shortest path from a specified vertex to Another specified verte x:\n• DIJKSTRA’S ALGORITHM\nii) Shortest path between every vertex pair :\n• WARSHALL FLOYDS ALGORITHM"
+    },
+    {
+      "page": 28,
+      "text": "Kruskal Algorithm:( for finding shortest spanning\ntree)\n1. List all edges of the graph G in order of increasing weight.\n2. Select a smallest edge of G.\n3. Select another smallest edge that makes no circuit with the\npreviously selected edges.\n4. Continue step (3) until (n-1) edges have been selected .\nThese edges will constitute the desired shortest spanning tree.\nE.g.\n7,7,8,9,9,10,10,11,12,16,17,20."
+    },
+    {
+      "page": 30,
+      "text": "Prim’s Algorithm:\n1) Draw n isolated vertices and label them v\n1\n, v\n2\n, …v\nn\n.\n2) Tabulate gm weights of the edges of G in an n by n\ntable. (Note that the entries in the table are symmetric\nwith respect to the diagonal and the diagonal is empty).\n3) Set the weights of non existent edges as large.\n4) Start from vertex v\n1\nand connect to its nearest neighbour\n(i.e. to the vertex which has the smallest entry in row1 of\nthe table), says v\nk\n.\n5) Now consider v\n1\nand v\nk\nas one sub graph and connect\nthis sub graph to its close to neighbour(i.e. to a vertex\nother than v\n1\nand v\nk\nthat has the smallest entry among all\nentries in rows 1 and k). Let this new vertex be v\ni\n."
+    },
+    {
+      "page": 31,
+      "text": "6) Next regard the tree with vertices v1, vk vi as one sub\ngraph, and continue the process until all n vertices have\nbeen connected by n-1 edges."
+    },
+    {
+      "page": 32,
+      "text": "i) A simple weighted digraph G of n vertices is described by n x n\nmatrix D = [ d\nij\n], where\nd\nij\n= length (or distance or weight) of the directed edge\nfrom vertex i to vertex j,\nd ij ≥ 0.\nd ij = 0\nd ij = ∞, if there is no edge from i to j.\nii) In general d ij ≠ d ji and triangle inequality need not be satisfied.\nd ij ≤ d ik+ d kj"
+    },
+    {
+      "page": 33,
+      "text": "iii) The distance of a directed path P is defined to be the sum of\nthe length of the edges in P.\nProblem is the find the shortest possible path and its\nlength of a starting vertex s to terminal vertex t."
+    },
+    {
+      "page": 34,
+      "text": "Note:\ni) Suppose in a graph we have self loops and parallel edges\n(it simple graph), it can be made simple by discarding all\nself loops and replacing every set of parallel edges by the\nshortest edge among them.\nii) If graph is not directed, then d ij = d ji and each\nundirected edge is replaced by two appositely directed\nedge of same weight.\niii) If the graph is not weighted, d ij = 1."
+    },
+    {
+      "page": 35,
+      "text": "diagram"
+    },
+    {
+      "page": 36,
+      "text": "Dijkstra’s Algorithm:\ni) This algorithm labels the vertices of the given digraph. At each\nstage in the algorithm some vertices have permanent labels and\nothers temporary labels . The algorithms begin by assigning a\npermanent label by assigning a permanent label o to the starting\nvertex s and a temporary label ∞ to the remaining n-1 vertices.\nii) From then on, in each iteration another vertex gets a permanent\nlabel, according to the following rules.\na) Every vertex j that is not very permanently labeled gets a\nnew temporary label whose value is given by\nmin [old label of j, (old label of i + d\nij\n)]\nwhere i is the latest vertex permanently labeled, in the\npreviously iteration and dij is the direct distance between vertices I\nand j. If it‟s i and j are not joined by an edge, then dij = ∞."
+    },
+    {
+      "page": 37,
+      "text": "b) The smallest value among all the temporary labels is found,\nand this becomes the permanent label of the corresponding vertex. In\nthe case of tie, select any one of the candidates for permanent\nlabeling.\nSteps 1 and 2 are repeated alternately until the destination vertex „t‟\ngets a permanent label.\nNote: The 1st vertex to be permanently labeled is at a distance\nof O from s.\nThe 2\nnd\nvertex to get a permanent label (out of the remaining n-1\nvertices) is the vertex closest to s. From the remaining n-2 vertices,\nthe next one to be permanently labeled is the 2\nnd\nclosest vertex to s.\nAnd so on."
+    },
+    {
+      "page": 38,
+      "text": "Diagram"
+    },
+    {
+      "page": 41,
+      "text": "The algorithm described does not actually list the shortest path\nfrom the starting vertex to the terminal vertex; it only gives the\nshortest distance.\nThe shortest path can be easily constructed by working backward\nfrom the terminal label differ exactly by the length of the connecting\nedge(A tie indicates more than one shortest path).\ni ← min (j, i+d\nij\n)."
+    },
+    {
+      "page": 42,
+      "text": "Algorithm:\n1) for h = 1 to n do “shortest”\nbeing s -----  t\nlabel(1) ← ∞\nvect (1) ← 0\nEnd j ← min (j, i d ij )\n2) Label (s) ← o ↑\nvect (s) ← 1 label (j)\ni ← s."
+    },
+    {
+      "page": 43,
+      "text": "3) M ← ∞\nin\nfor j=1 to n do\nbegin\nif (vect(j) ≠ 1)\nz ← label (i) + d ij\nif z < label (j) then\nlabel(j) ← z\nif (label (j) ≤ M\nin\nM ← label(j)\nin\np ← j\nend"
+    },
+    {
+      "page": 44,
+      "text": "4) Vect (p) ← 1\nif (p≠ t) i ←p\ngo to step (3)\n5) Label t ← label (t)\n6) Print label t\n7) stop."
+    },
+    {
+      "page": 46,
+      "text": "• Starting with the n by n (n x n) matrix D=[dij] of direct\ndistances, n different matrices D\n1\n,D\n2\n,….,D\nn\nthey are constructed\nsequentially.\n• Matrix D\nk\n, 1 < k < n may be through of as matrix whose\n(i,j) entries gives the length of shortest directed path among all\ndirected path from i to j, with vertices 1,2,…..,k. allowed as the\nintermediate vertices ."
+    },
+    {
+      "page": 47,
+      "text": "Matrix D\nk\n= [ d\nij\n(k)\n] is constructed from D\nk-1\noccurring\nto the following rule.\nd\nij\n(k)\n= min [ d\nij\n(k-1)\n, ([ d\nik\n(k-1)\n+ d\nkj\n(k-1)\n]) ]\nwhere k=1,2,……..n\nd\nij\n(0)\n= d\nij\nThat is iteration1, vertex1 is inserted in the path from\nvertex i to j if d\nij\n> d\ni1\n+d\n1j\n, In iteration 2,\nvertex 2 is inserted."
+    },
+    {
+      "page": 48,
+      "text": "Suppose for example let as shortest directed path from 7 to 3\nis 7 4 1 9 5 3\nThe following replacement occurs\nInteration1: d\n49\n(0)\nis replaced by ( d\n41\n(0)\n+ d\n19\n(0)\n)\nInteration4: d\n79\n(0)\nis replaced by ( d\n74\n(3)\n+ d\n49\n(3)\n)\nInteration5: d\n49\n(0)\nis replaced by ( d\n95\n(4)\n+ d\n53\n(4)\n)\nInteration9: d\n49\n(0)\nis replaced by ( d\n79\n(8)\n+ d\n93\n(8)\n)\nOnce the shortest distance is obtained in d\n73\n(9)\nthe value of\nthis entry will not altered in subsequence operation."
+    },
+    {
+      "page": 49,
+      "text": "Shortest path between every vertex pair :\nfor k ← 1 to n do\nfor i ← 1 to n do\nif d\nik\n< > ∞\nthen\nfor j ← 1 to n do\nif d\nkj\n<> ∞\nthen\nmin\n$≤ d\nik\n+ d\nkj\nmin\nif $ < d\nij\nthen\nmin\nd\nij\n← $"
+    },
+    {
+      "page": 50,
+      "text": "(or)\nfor k ← 1 to n do\nfor i ← 1 to n do\nfor j ← 1 to n do\ndij ← min {dij, dik + dkj} k = 1"
+    }
+  ]
+}
